@@ -1,0 +1,5 @@
+# Historical reference versions for separately authorized private integration only.
+torch==2.5.1
+transformers==4.37.0
+safetensors==0.6.2
+tokenizers==0.15.2

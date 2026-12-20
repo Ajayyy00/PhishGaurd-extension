@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>PhishGuard research dashboard</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header class="banner"><div class="wrap top"><div class="brand"><img src="icon48.png" alt="">PhishGuard <span>3.0</span></div><nav><span class="bubble">Observation only</span><a class="btn" href="settings.html">Settings</a></nav></div></header>
+<div class="wrap layout"><aside><span class="label">Workspace</span><a class="selected" href="#current">Current page</a><a href="#components">Components</a><a href="#features">Research features</a><a href="#architecture">Architecture</a><a href="#limits">Limitations</a><a href="#help">Getting started</a></aside>
+<main>
+<section id="current"><div class="hero"><img src="icon256.png" alt=""><div class="label">PhishGuard research console</div><h1>Current observation</h1><p>Local document evidence and service health. This build observes changes without sharing page text.</p></div>
+<div class="two">
+<article><div class="label">Selected tab</div><h2 class="host" id="host">Open from the extension popup</h2><div id="state" class="summary" role="status"></div><p id="guidance">Use only on approved, logged-out pages. No actions are blocked.</p><button id="scan" class="primary">Rescan</button><p id="note" role="status"></p></article>
+<article><div class="label">Current evidence</div><dl id="details"></dl></article></div></section>
+<section id="components"><h2>Detector components</h2><div class="card"><div class="top"><strong>Execution status</strong><span class="bubble">Public build</span></div>
+<dl><div><dt>Chrome observer</dt><dd>Packaged locally</dd></div><div><dt>Loopback authentication</dt><dd id="service">Not checked</dd></div>
+<div><dt>C1, F-tree and DQ2</dt><dd>Weights unavailable</dd></div><div><dt>URLBERT v4 and v6</dt><dd>WASM assets unavailable</dd></div>
+<div><dt>GTE-small</dt><dd>Python inference disabled</dd></div><div><dt>Frozen B decision</dt><dd>No inference completed</dd></div></dl>
+<a href="settings.html">Manage connection and site access →</a></div></section>
+<section id="features"><h2>Four research features</h2><div class="two">
+<article><h3>Adaptive inference</h3><p>Evidence changes are tracked separately. The model cache is inactive. No savings have been measured here.</p></article>
+<article><h3>Temporal reassessment</h3><p>The observer checks relevant DOM and route changes, retires replaced fields and deduplicates unchanged evidence.</p></article>
+<article><h3>Sensitive actions</h3><p>Focus and submit context can be observed. No password, one-time code or card value is needed. No blocking.</p></article>
+<article><h3>Hybrid computation</h3><p>The research route split browser scoring and Python embeddings. It is unavailable in this public installation.</p></article></div></section>
+<section id="architecture"><h2>Architecture</h2><article><h3>Document → isolated observer → tab status</h3><p>Local URL and DOM features identify meaningful changes. The worker checks the top document and revision before sending a summary to this screen. The optional Flask service reports availability only.</p></article></section>
+<section id="limits"><h2>Known limitations</h2><article><p>Only the top HTML document is supported. Complex, hidden or private content can make evidence incomplete. No live detector or protection guarantee is provided.</p></article></section>
+<section id="help"><h2>Installation and troubleshooting</h2><article><p>Load the unpacked dist/phishguard-v3 folder through chrome://extensions. Pin PhishGuard, open a permitted page, then choose Observe page. Use Settings to pair or revoke access.</p><p>If the service disconnects, restart backend.py and pair with the new code. If the page changes, reopen the popup. Reload the extension after a rebuild. A connected service still has no model assets.</p></article></section>
+</main></div></body></html>

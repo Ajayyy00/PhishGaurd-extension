@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>PhishGuard settings</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main class="settings">
+<div class="top"><div class="brand"><img src="icon48.png" alt="">PhishGuard <span>3.0</span></div><a href="dashboard.html">Dashboard</a></div>
+<article><h1>Research settings</h1><p>Observation only. No site gets automatic access by default.</p>
+<label>Appearance <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></article>
+<article><div class="label">Loopback only</div><h2>Local diagnostics</h2>
+<p>Start the 5G backend. Enter its one-use code within ten minutes. Pairing lasts up to one hour or until browser or service restart. It cannot unlock models.</p>
+<div class="row"><input type="password" autocomplete="off" aria-label="One-use pairing code" id="code" placeholder="One-use code" maxlength="16"><button class="primary" id="pair">Pair</button><button id="health">Check</button><button id="disconnect">Disconnect</button></div>
+<div id="service" role="status">Not checked</div><p>127.0.0.1 port 18570. Only authenticated diagnostic requests with an empty JSON object are sent. No page evidence leaves Chrome.</p></article>
+<article><h2>Approved sites</h2><p>Use the popup to approve a public origin. Stop automatic observation here before signing in. Avoid private sites and personal accounts. Page screening is limited.</p><div id="sites"></div></article>
+<article><h2>What stays local</h2><p>Only appearance and explicitly approved origins persist. Current evidence stays in the document. Closing or replacing it retires its state. Removing the extension clears extension storage.</p></article>
+</main></body></html>

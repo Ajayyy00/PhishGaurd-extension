@@ -1,0 +1,21 @@
+{
+  "name": "phishguard-developer",
+  "version": "3.5.7",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "python -m pip install -r backend/requirements.txt -r ml/requirements.txt",
+    "build:extension": "node scripts/build.cjs",
+    "start:backend": "python -B backend/backend.py",
+    "demo": "python -B backend/demo.py",
+    "test": "npm run build:extension && python -B scripts/verify.py",
+    "verify": "npm test",
+    "test:chrome": "node tests/browser.cjs",
+    "simulate:check": "node --test research/phase5f/engine.test.cjs research/phase5fr/policy.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
