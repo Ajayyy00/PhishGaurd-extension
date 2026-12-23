@@ -1,0 +1,23 @@
+{
+  "id": "kgjbmgphclooboodlmfpdkpnmbcgbicl",
+  "files": {
+    "manifest.json": "e8238710a16b008951593bd874ae054c2e4b3c23564ec21ac38608afddd25430",
+    "icon16.png": "0cb7d5e64993f0afe9a24ca59c03bc170768a28122692479bbd14095d500366d",
+    "icon32.png": "961e62ef8e0a243616c5760dc2c8f3063a3cbb300e6e413320fc23ff869c39ca",
+    "icon48.png": "5512272a8b524b16c05be9b13956e2acecc2cc3a1513d7ddb76efe35d8f366d0",
+    "icon128.png": "0fec228fe243ca33b446772da250ec5e8bbf392929217dc4f859861b2ec69d94",
+    "features.mjs": "1bcbd8905d2b20dab332ff6734d899bff50b056dbcc721dde40e9aa42d05e461",
+    "hybrid.mjs": "67aa4b972bb6c1d6fdf2bffa07b80fd352afa944af1ff34cc36528fb2c3ca50f",
+    "observer.js": "d60d1dbf83a9c3bef44cf41deb608089fad00e7a016ad1ab99c12dd918222d87",
+    "style.css": "303000440290d3a57afdf97dedeadacb635212ed2659abf9850cdb2f2fa16494",
+    "owner.html": "7d57c8fc0e08a39c8c7ff45b40cbe8506cfc92c04c70ba8ed978b41b24059478",
+    "dashboard.html": "bc09800fbac1d89a52e183886a7d34e60f6918ea71ee707281adeaa67daf8f9a",
+    "settings.html": "5e721d7e28981a4d21375215fdd8fb84a2635d5ebf66610ae7e843f484eaa059",
+    "popup.html": "904a37c0ab2f0287aeecc5efdfba26822a3da0ec7fa2407fac89752605b0ac66",
+    "owner.js": "f17c7b008998aa77e11144638e0d85e194dd9965d20defcc5d9c2016c3f3bc8c",
+    "engine.mjs": "5b470f2e731042ac046681f4a3959d8008532fece064f256de5851d1682530c7",
+    "ui.js": "3492915a31c5193a33efe03775755b4d704f8e5c05d11b97b34b93fe5be37ca7",
+    "worker.js": "1f72106ad864a21faefb63a125f3ebe0528332b9f948afc3801266693988ff94",
+    "pins.json": "44221cf3d951457974989938fb2ce68ee89b71b741ae1570821f2d79311e21c3"
+  }
+}

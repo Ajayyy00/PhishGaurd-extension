@@ -6,6 +6,8 @@
     "node": ">=22"
   },
   "scripts": {
+    "build:final": "node deployment/local/build.cjs",
+    "test:final": "npm run build:final && node deployment/local/build.cjs --check && cd deployment/local && node --test tests/startup.cjs",
     "setup": "python -m pip install -r backend/requirements.txt -r ml/requirements.txt",
     "build:extension": "node scripts/build.cjs",
     "start:backend": "python -B backend/backend.py",

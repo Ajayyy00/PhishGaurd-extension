@@ -1,4 +1,35 @@
-# PhishGuard 3.0
+# PhishGuard Local 3.6.0
+
+The `optimize-public` branch adds the source for the observation-only Chrome extension and its Windows companion. You can rebuild the reviewed public extension without downloading weights, signing in, installing a Windows service or changing the registry.
+
+## Build the public extension
+
+With Node.js 22 or newer and npm, run these commands in a fresh directory.
+
+```powershell
+git clone --single-branch --branch optimize-public https://github.com/Ajayyy00/PhishGaurd-extension.git
+Set-Location PhishGaurd-extension
+npm run test:final
+```
+
+This builds the 18 files in `dist/phishguard-final`, checks their SHA-256 hashes and runs ten public startup tests. Use `npm run build:final` for the build alone. The generated directory stays out of Git. The builder refuses unexpected files and changed outputs. Keep personal files and private assets out of this directory.
+
+1. Use a dedicated Chrome 127+ profile. Open `chrome://extensions`, enable Developer mode and choose **Load unpacked**.
+2. Select **dist/phishguard-final**. Pin **PhishGuard Local**. Avoid another copy with the same ID.
+3. Check the popup, dashboard and settings. **Analysis unavailable** is expected here. This build has no model assets or authorized service. An unavailable result says nothing about a site's safety. Use only local test pages. Do not type personal data or credentials.
+
+## What is included
+
+- `deployment/local/extension` contains the observer, worker, local inference adapter and interface. The builder shares the existing project’s extraction code, suffixes, icons and styles. See [third-party notices](THIRD_PARTY_NOTICES.txt).
+- `deployment/local/companion` and `manage.ps1` contain the Windows companion source and installation tooling. The authenticated reference and the CPU ONNX experiment are separate. Genuine ONNX parity, ordinary-site inference and Windows login recovery remain unverified. Do not run installation or provisioning without the custodian's environment, current rights and explicit consent. The legacy demo backend below cannot provide ML to this build.
+- `deployment/local/tests` contains public tests. Test doubles stay out of the extension. The Python tests require their own Python environment and packages, including Flask, NumPy, ONNX and ONNX Runtime. The bridge compilation test requires Windows.
+- `research/run1p` contains the local fixture, shared helpers and public file hashes. Historical limits describe earlier experiments and confer no access. Never commit model binaries, session records, authorization files, profiles, personal data or generated evidence.
+
+The source snapshot was prepared from the public review for Windows checkpoint `bdabe7a9665100e14b11142fe0e485423b4d533a`. Its build paths were adapted to the developer branch. The expected file hashes are in [build.json](deployment/local/benchmarks/build.json). This branch does not contain the private checkout, training data, models or the research archive.
+
+---
+
+# Earlier Phase 5G developer build (3.5.7)
 
 A Chrome MV3 research extension for observing page changes and sensitive-action context. This independent developer branch derives from the Phase 5G application and selected research source through 5F-R. **Analysis unavailable is expected.** The public service authenticates and reports health. It cannot load a detector. There is no blocking or protection guarantee. Keep this build in a dedicated profile.
 

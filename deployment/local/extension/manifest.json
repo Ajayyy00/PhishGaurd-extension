@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "127",
+  "name": "PhishGuard 3.0 | Local verification",
+  "version": "3.5.7",
+  "description": "Local synthetic pages only. Read-only observer, diagnostics and recorded replay.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "PhishGuard research",
+    "default_popup": "popup.html"
+  },
+  "options_page": "settings.html",
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' http://127.0.0.1:18570; object-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}

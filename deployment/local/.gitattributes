@@ -1,0 +1,4 @@
+* text=auto eol=lf
+benchmarks/** -text whitespace=cr-at-eol
+*.png -text
+benchmarks/*.txt -diff

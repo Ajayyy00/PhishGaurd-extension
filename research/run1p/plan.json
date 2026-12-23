@@ -1,0 +1,73 @@
+{
+  "urls": [
+    "http://127.0.0.1:18571/",
+    "http://alder.test/login/public/0",
+    "https://alder.test/login/public/0",
+    "http://alder.test/account/recovery/public/0",
+    "https://alder.test/payment/public/0",
+    "http://birch.test:18642/login/public/1",
+    "https://birch.test:18642/login/public/1",
+    "http://alder.test/login/en/10",
+    "https://alder.test/login/en/10",
+    "https://alder.test/account/recovery/en/10",
+    "https://alder.test/shop/en/10"
+  ],
+  "ids": [
+    0,
+    1,
+    4,
+    7,
+    16,
+    17,
+    160,
+    161,
+    165,
+    171
+  ],
+  "hashes": [
+    "46d00dd7ae1efa46f124d2f1c4e9377d7de35f57339d2ec00463901e4ceb8b64",
+    "46d00dd7ae1efa46f124d2f1c4e9377d7de35f57339d2ec00463901e4ceb8b64",
+    "b9f10b59269b274b916ca1ece2f2e354bd463cf7093812ccf193ba498f84e293",
+    "f2f02670b7a70c54d525f5d5bb8eaf0b8f50cfdad8600cb81643df5a97cdda6c",
+    "5cee308353ddb478317f5ea22e3698e9ff9b91769c22887fb91585064fff2358",
+    "5cee308353ddb478317f5ea22e3698e9ff9b91769c22887fb91585064fff2358",
+    "d744d3e973991f857a6b278430e447b43bdeb7a466c573b7889c3925412f446c",
+    "d744d3e973991f857a6b278430e447b43bdeb7a466c573b7889c3925412f446c",
+    "8badf4f9ce4edbbf3cb7de19927823d618a24ce6dde92ea0c4c2f06072cc72d6",
+    "bd863eecf53fad42fc8c7c00be9d80f1c4445c217e7e7df9ffae1970a3be2f6f"
+  ],
+  "demo": "32656ab4da85e37c6b6a16fbad47735640cbf26c3da2863773312043983f673d",
+  "schedule": [
+    [
+      "local",
+      "add",
+      "replace",
+      "manual",
+      "otp",
+      "card",
+      "route",
+      "reload",
+      0,
+      1,
+      4,
+      7,
+      16,
+      17
+    ],
+    [
+      160,
+      161,
+      165,
+      171
+    ]
+  ],
+  "max": {
+    "launches": 2,
+    "observations": 20,
+    "embed": 20,
+    "references": 20,
+    "temporaryBytes": 943718400
+  },
+  "stopBefore": "2027-01-07",
+  "scope": "Synthetic only. First launch local 8 observations then 6 static across tabs. Second launch 4 static. Two remaining observations reserved for manual local use. No failed-slot replacement."
+}
