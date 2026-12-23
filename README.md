@@ -91,3 +91,9 @@ This repository carries no trained weights, learned vocabulary, IDF, scaling par
 Keep fit, model selection, threshold choice and independent evaluation groups separate. C1-N remains a feature experiment. Test scheme and port sensitivity and investigate excessive uncertainty before reconsidering downstream fusion. Compare ranking with actual exposure and legitimate interruptions separately. Independent real-page validation requires its own authorization and labeled population. Latency and memory targets remain unresolved. These fixtures cannot establish accuracy.
 
 The suffix rules are covered by THIRD_PARTY_NOTICES.txt. No repository-wide licence was found in the source checkout. The legacy extension package's MIT metadata is not a blanket licence for this project or its missing assets.
+
+## Coverage 1 research
+
+See the [repair report](research/coverage1r/REPORT.md) and [dataset review](research/coverage1r/SOURCES.md). Use coverage1r for corrected contracts. No training or deployment permission is included.
+
+Run node --test --test-reporter=tap check.test.mjs plain.test.mjs from research/coverage1r. Complete Python integrity replay and gallery require the local review archive. Local logs, historical tables, screenshots, builds and model files are excluded. Locks identify the local review files.
