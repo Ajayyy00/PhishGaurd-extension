@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-14T04:33:46.785596+00:00",
+ "pins": {
+  "research/final_freeze/freeze.py": "47eca0c872a6b9cf410610e576bd59999ba587013e055d44a285fe5d5857d473",
+  "evidence/final_freeze/protocol.json": "cf69bcd2333b3a04f4b64fd77811c63a5557974e426cb7f9d092f241d7079cb8",
+  "evidence/phase4adq2/lock.json": "c97414dcb6eb36d35acd308c89537aedd97cfe8a43177ae128f4f1dc692c1e19",
+  "evidence/phase4adq/lock.json": "5c38c82542d3806765b3b1600a0ca6b03514785b9adc62dac08f91dac44a4145",
+  "research/phase4adq2/fusion2.py": "dc2263de33490372d9ceecfac3afd73e180a4a9ffc9087ec930a5c80c052c3ab",
+  "research/phase4adq/model_dq.py": "a5fc82073cab268fb0d2121073c8ea0bf4f39a89d190e1ff8b3ce02246ed7798",
+  "research/phase4adq/prepare.py": "adc400340a15da1dd3598cf07a3bf0ce5f8605269e4abcc49e78cd024851884a",
+  "research/phase4adq/semantic.py": "ad077f7aef1dcbeb3aeb2ed318df6580bc93dbcda924c71a51653e8078287889"
+ },
+ "points": {
+  "C1": 1.3954648449591576,
+  "F-tree": 1.7088708689423895,
+  "v6": 0.9846409559249879,
+  "v4": 0.9996721744537355,
+  "linear": 2.1981262586449897,
+  "tree": 2.4920591595460704
+ },
+ "limits": [
+  3.506342102717042,
+  1.7784882681633616
+ ],
+ "n": 998,
+ "eligible": [
+  603,
+  193
+ ],
+ "membership": "2256c838bba57c116547896574fce44a9b7ecb9367ba65db28ad49761d65e10a",
+ "tree": "10d8222b202b2fa21678095c45387730a8be1300e27e99b5ffb86e081636cdf4"
+}

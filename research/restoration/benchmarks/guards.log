@@ -1,0 +1,8 @@
+test_closed_http (__main__.Closed.test_closed_http) ... ok
+test_origin (__main__.Closed.test_origin) ... ok
+test_unavailable (__main__.Closed.test_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.060s
+
+OK

@@ -1,3 +1,17 @@
+# PhishGuard 3.0 multimodal restoration
+
+[Install the restored extension and review the checklist](research/restoration/README.md) · [56 synthetic Chrome screenshots](screenshot/MultimodalRestoration_20261224-110316/index.html)
+
+Use **dist/phishguard-restored** for Chrome Load unpacked. This branch packages the restoration from local checkpoint 6fa837435ae41b1b05adb44fa1af75f7ad74051e on the public recent baseline. The public build has no models or private companion registration. The 18 matched decisions were observed in a separate authorized fixture session that has ended. They measure integration only.
+
+From research/restoration run node build.cjs --check, node --test tests/startup.cjs and python -B verify.py using Python 3.11. The last command verifies the archived public files and recounts outcomes offline. The protected controller requires the original checkout and separate authorization. No grants, private inputs or weights are provided.
+
+The [post-V5 audit](https://github.com/Ajayyy00/PhishGaurd-extension/tree/9192b0fcb28af45b8953207085b5ad1b981639dd/research/post-v5-audit) informed the size and hash verification of original evidence. Its Compact models and outcomes are separate.
+
+## Earlier public handoff
+
+The following documentation describes the original recent branch and its separate observer build.
+
 # PhishGuard 3.0
 
 A Chrome MV3 research extension for observing page changes and sensitive-action context. This independent developer branch derives from the Phase 5G application and selected research source through 5F-R. **Analysis unavailable is expected.** The public service authenticates and reports health. It cannot load a detector. There is no blocking or protection guarantee. Keep this build in a dedicated profile.
@@ -37,7 +51,7 @@ If activation is restricted, prepend the venv to the current shell instead with 
 | ml/ | Static HTML reduction, F-tree and DQ2 utilities, frozen B parameters, ranking and paired metrics, disabled embedding and WASM loader interfaces. |
 | research/phase1b, phase2 | Projected URL inputs, C1 feature transforms and training routines. No acquisition or private reader. |
 | research/phase4b, phase4c, phase4d, phase4e, phase4ei | Field classification, shared synthetic fixture generators, numerical inference, voting and policy primitives. |
-| research/phase5a | P1–P4 dependencies, cancellation and retry checks, v2 ledger scoring functions with family bootstrap. No archived enrollment logs. |
+| research/phase5a | P1â€“P4 dependencies, cancellation and retry checks, v2 ledger scoring functions with family bootstrap. No archived enrollment logs. |
 | research/phase5c, phase5cn, phase5cr | Rendered DOM and URL features, transport-neutral C1-N representation, counterbalanced HTTP/HTTPS and port plans, C1 attribution. |
 | research/phase5f, phase5fr | Detector-independent timing and exposure simulation, P2-T, paired statistics and a separate synthetic Chrome harness. These files are never registered by the ordinary observer. |
 | tests/ | Distribution checks, cache invalidation and rejection tests, optional headed browser exercise. Other unit tests live next to their modules. |

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Settings · PhishGuard Live</title><link rel="stylesheet" href="style.css">
+<body class="view" data-page="settings">
+<header class="top"><div class="brand"><img src="icon48.png" alt="">PhishGuard <span>Live</span></div><span class="bubble">Observation only</span></header>
+<main><h1>Settings</h1><section class="card" id="status"><div class="label" id="host">Local analysis</div>
+<div class="summary" id="signal" role="status"><span class="signal" id="mark">…</span><div><h2 id="state">Initializing</h2><p id="reason">Checking the companion and model owner.</p></div></div>
+<dl id="facts"></dl><div class="row"><button class="primary" hidden id="allow">Allow this site</button><button hidden class="primary" id="scan">Rescan</button><button id="retry">Reconnect</button></div></section>
+<section id="components" class="card" hidden><div class="label">Local inference</div><h2>Detector components</h2><dl id="models"></dl><p id="explain"></p></section>
+<section id="preferences" class="card" hidden><h2>Display & access</h2><label>Appearance <select id="theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><p>Only approved local fixtures can be observed. Removing a site stops its assessments. No form values are read.</p><div id="permissions"></div></section>
+<footer><nav><a id="dash" href="dashboard.html" target="_blank">Dashboard ↗</a><a id="prefs" href="settings.html" target="_blank">Settings ↗</a></nav><small>Local fixtures only · No actions blocked</small></footer>
+</main><script src="ui.js"></script></body></html>

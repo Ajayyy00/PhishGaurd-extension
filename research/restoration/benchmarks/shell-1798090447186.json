@@ -1,0 +1,15 @@
+{
+  "mode": "shell",
+  "shots": [
+    {
+      "target": "18_Public/shell-1798090447186-no-grant.png",
+      "scenario": "No active grant",
+      "mode": "shell",
+      "at": "2026-12-24T05:34:09.470Z"
+    }
+  ],
+  "requests": 0,
+  "state": "missing",
+  "version": "134.0.6998.165",
+  "cleaned": true
+}

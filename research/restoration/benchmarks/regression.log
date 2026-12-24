@@ -1,0 +1,60 @@
+TAP version 13
+# Subtest: optional storage guard and fresh authorization
+ok 1 - optional storage guard and fresh authorization
+  ---
+  duration_ms: 7.1561
+  ...
+# Subtest: optional storage guard and fresh authorization
+ok 2 - optional storage guard and fresh authorization
+  ---
+  duration_ms: 1.6601
+  ...
+# Subtest: optional storage guard and fresh authorization
+ok 3 - optional storage guard and fresh authorization
+  ---
+  duration_ms: 1.3104
+  ...
+# Subtest: rejected owner init permits retry and does not restore old rows
+ok 4 - rejected owner init permits retry and does not restore old rows
+  ---
+  duration_ms: 3.057
+  ...
+# Subtest: document scope and sequence
+ok 5 - document scope and sequence
+  ---
+  duration_ms: 1.2461
+  ...
+# Subtest: no authority in messages to the owner and no broad origins
+ok 6 - no authority in messages to the owner and no broad origins
+  ---
+  duration_ms: 2.3124
+  ...
+# Subtest: HTTP observers initialize with getRandomValues alone
+ok 7 - HTTP observers initialize with getRandomValues alone
+  ---
+  duration_ms: 5.2496
+  ...
+# Subtest: restart bootstrap requires a current allowlisted URL and permission
+ok 8 - restart bootstrap requires a current allowlisted URL and permission
+  ---
+  duration_ms: 2.2243
+  ...
+# Subtest: one embedding per current request, reject duplicate and revoked jobs
+ok 9 - one embedding per current request, reject duplicate and revoked jobs
+  ---
+  duration_ms: 2.0916
+  ...
+# Subtest: an old observation cannot survive a replacement while being verified
+ok 10 - an old observation cannot survive a replacement while being verified
+  ---
+  duration_ms: 3.8408
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 152.3093

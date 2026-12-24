@@ -1,0 +1,23 @@
+{
+  "id": "cgpglcjipdbjohglbfmlehlgcpkihogc",
+  "files": {
+    "manifest.json": "440e97b9f38bad90a1c73a85695fce3a4a590a23575247166054fdb7623f46f7",
+    "icon16.png": "0cb7d5e64993f0afe9a24ca59c03bc170768a28122692479bbd14095d500366d",
+    "icon32.png": "961e62ef8e0a243616c5760dc2c8f3063a3cbb300e6e413320fc23ff869c39ca",
+    "icon48.png": "5512272a8b524b16c05be9b13956e2acecc2cc3a1513d7ddb76efe35d8f366d0",
+    "icon128.png": "0fec228fe243ca33b446772da250ec5e8bbf392929217dc4f859861b2ec69d94",
+    "features.mjs": "1bcbd8905d2b20dab332ff6734d899bff50b056dbcc721dde40e9aa42d05e461",
+    "hybrid.mjs": "67aa4b972bb6c1d6fdf2bffa07b80fd352afa944af1ff34cc36528fb2c3ca50f",
+    "observer.js": "14a5334aea5b7789a19dd3e59f0f0fcb18c74273b61b5a9d0db354191b1006c5",
+    "style.css": "e8bfd83c3b925da9d3ec7f0114f2d8d167fc6524deeeffed6e69fa47242e085d",
+    "owner.html": "7d57c8fc0e08a39c8c7ff45b40cbe8506cfc92c04c70ba8ed978b41b24059478",
+    "dashboard.html": "80f9533a9a8cb73346223eb5f6d2a054ff2c9cacab07633435e3196ddaf6e29c",
+    "settings.html": "a541ca76c3dc1e1c3a7b48cbe4facba4828f2ac69daaa4684bb83b2594c8cee8",
+    "popup.html": "42ce1156ff6cd8ae6f6e4617a68d7ee95fd6cac8cdddfcfe76b24afbf8d4d71d",
+    "owner.js": "f17c7b008998aa77e11144638e0d85e194dd9965d20defcc5d9c2016c3f3bc8c",
+    "engine.mjs": "5b470f2e731042ac046681f4a3959d8008532fece064f256de5851d1682530c7",
+    "ui.js": "534e4678d2ecb198740b88e15f47e782cd74f3b229bf1a9176906383963245f5",
+    "worker.js": "835c987a815410099bf1dd523bc50e6f26912daef3464a4d972c6d3bced2bcdc",
+    "pins.json": "44221cf3d951457974989938fb2ce68ee89b71b741ae1570821f2d79311e21c3"
+  }
+}

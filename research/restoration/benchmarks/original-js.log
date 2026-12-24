@@ -1,0 +1,45 @@
+TAP version 13
+# Subtest: all binding dimensions
+ok 1 - all binding dimensions
+  ---
+  duration_ms: 1.1375
+  ...
+# Subtest: reject stale duplicate and late
+ok 2 - reject stale duplicate and late
+  ---
+  duration_ms: 0.2217
+  ...
+# Subtest: addresses
+ok 3 - addresses
+  ---
+  duration_ms: 1.401
+  ...
+# Subtest: unchanged inference and extraction
+ok 4 - unchanged inference and extraction
+  ---
+  duration_ms: 5.9223
+  ...
+# Subtest: public worker registers even when access-level method is missing
+ok 5 - public worker registers even when access-level method is missing
+  ---
+  duration_ms: 3.2449
+  ...
+# Subtest: scripted transport rejects missing proof, replay and replaced instance
+ok 6 - scripted transport rejects missing proof, replay and replaced instance
+  ---
+  duration_ms: 44.9502
+  ...
+# Subtest: deployment inventory, fixture pins and offline boundaries
+ok 7 - deployment inventory, fixture pins and offline boundaries
+  ---
+  duration_ms: 22.8081
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 190.0198

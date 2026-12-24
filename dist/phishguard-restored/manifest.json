@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "127",
+  "name": "PhishGuard Restored",
+  "version": "3.5.9",
+  "description": "Observation only. Local ML and per-site controls. This release is restricted to authorized synthetic fixtures.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "offscreen",
+    "nativeMessaging",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://alder.test/*",
+    "https://alder.test/*",
+    "http://birch.test/*",
+    "https://birch.test/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "PhishGuard Restored",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "options_page": "settings.html",
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' http://127.0.0.1:18572; object-src 'none'; base-uri 'none'; form-action 'none'"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArHEVsOaaChXl9jCFT+nRU2HlxzgxDpv8h2sTp/Jjlwrqa/p2GqZ0SwuXBC9SAnHhbqq3dTgWthVqlFyFQZNUtzFyGMz1Fcw9cjwssYAcnhpyNy/uJj0FtOehI/AsjTfOUcq6iqRByhCOts/vtmmDeGGcMbz1UdY6WDZQP4e3oO2PG6cKX2DMZ3ewxvt/L28S2k/kJpsoFYrWSu6x7k+DgNTuH2JTESOzZeKGqRYM8EU0e3gExoBNNe663Or/qg/QVVPgvAdpHlePxDkJBSh27bz4YiF3e0VuVKWUcF3mVo3I32XI+9+WHHF2if2RDIaX/BzlYd1/87aakMfbX427VwIDAQAB",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "incognito": "not_allowed"
+}

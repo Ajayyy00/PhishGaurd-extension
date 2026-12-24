@@ -1,0 +1,13 @@
+test_bad_input (test_public.Public.test_bad_input) ... ok
+test_expiry_renewal (test_public.Public.test_expiry_renewal) ... ok
+test_missing_and_corrupt (test_public.Public.test_missing_and_corrupt) ... ok
+test_no_credentials (test_public.Public.test_no_credentials) ... ok
+test_no_inference_when_starting (test_public.Public.test_no_inference_when_starting) ... ok
+test_quota (test_public.Public.test_quota) ... ok
+test_replay (test_public.Public.test_replay) ... ok
+test_wrong_origin (test_public.Public.test_wrong_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.092s
+
+OK

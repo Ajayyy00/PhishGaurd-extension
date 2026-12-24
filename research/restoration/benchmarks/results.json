@@ -1,0 +1,340 @@
+{
+  "files": 18,
+  "screenshots": 56,
+  "public": "PASS",
+  "genuine": "PASS",
+  "closed": true,
+  "analysis": {
+    "mode": "protected",
+    "verdict": "PASS",
+    "counts": {
+      "MATCH": 18
+    },
+    "details": [
+      {
+        "slot": 1,
+        "scenario": "local",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 2,
+        "scenario": "add",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 3,
+        "scenario": "replace",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 4,
+        "scenario": "manual",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 5,
+        "scenario": "otp",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 6,
+        "scenario": "card",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 7,
+        "scenario": "route",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 8,
+        "scenario": "reload",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 9,
+        "scenario": "0",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 10,
+        "scenario": "1",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 11,
+        "scenario": "4",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 12,
+        "scenario": "7",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 13,
+        "scenario": "16",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 14,
+        "scenario": "17",
+        "launch": 1,
+        "status": "MATCH"
+      },
+      {
+        "slot": 15,
+        "scenario": "160",
+        "launch": 2,
+        "status": "MATCH"
+      },
+      {
+        "slot": 16,
+        "scenario": "161",
+        "launch": 2,
+        "status": "MATCH"
+      },
+      {
+        "slot": 17,
+        "scenario": "165",
+        "launch": 2,
+        "status": "MATCH"
+      },
+      {
+        "slot": 18,
+        "scenario": "171",
+        "launch": 2,
+        "status": "MATCH"
+      }
+    ],
+    "accepted": 18,
+    "measurements": {
+      "overall": {
+        "extraction": {
+          "n": 18,
+          "p50": 3.7000000001862645,
+          "maximum": 12.599999999627471,
+          "p95Screen": 12.599999999627471
+        },
+        "validated": {
+          "n": 18,
+          "p50": 292.199951171875,
+          "maximum": 1318.10009765625,
+          "p95Screen": 1318.10009765625
+        },
+        "ms": {
+          "n": 18,
+          "p50": 257.40000000037253,
+          "maximum": 1280,
+          "p95Screen": 1280
+        },
+        "workerMs": {
+          "n": 18,
+          "p50": 277.19999999925494,
+          "maximum": 1302,
+          "p95Screen": 1302
+        },
+        "backendMs": {
+          "n": 15,
+          "p50": 242.51670000012382,
+          "maximum": 1197.431499999766,
+          "p95Screen": 1197.431499999766
+        }
+      },
+      "first": {
+        "extraction": {
+          "n": 1,
+          "p50": 12.599999999627471,
+          "maximum": 12.599999999627471,
+          "p95Screen": 12.599999999627471
+        },
+        "validated": {
+          "n": 1,
+          "p50": 1318.10009765625,
+          "maximum": 1318.10009765625,
+          "p95Screen": 1318.10009765625
+        },
+        "ms": {
+          "n": 1,
+          "p50": 1280,
+          "maximum": 1280,
+          "p95Screen": 1280
+        },
+        "workerMs": {
+          "n": 1,
+          "p50": 1302,
+          "maximum": 1302,
+          "p95Screen": 1302
+        },
+        "backendMs": {
+          "n": 1,
+          "p50": 1197.431499999766,
+          "maximum": 1197.431499999766,
+          "p95Screen": 1197.431499999766
+        }
+      },
+      "subsequent": {
+        "extraction": {
+          "n": 17,
+          "p50": 3.7000000001862645,
+          "maximum": 12,
+          "p95Screen": 12
+        },
+        "validated": {
+          "n": 17,
+          "p50": 292.199951171875,
+          "maximum": 874.80029296875,
+          "p95Screen": 874.80029296875
+        },
+        "ms": {
+          "n": 17,
+          "p50": 257.40000000037253,
+          "maximum": 838.4000000003725,
+          "p95Screen": 838.4000000003725
+        },
+        "workerMs": {
+          "n": 17,
+          "p50": 277.19999999925494,
+          "maximum": 861.5999999996275,
+          "p95Screen": 861.5999999996275
+        },
+        "backendMs": {
+          "n": 14,
+          "p50": 238.68270000002667,
+          "maximum": 806.2632000001031,
+          "p95Screen": 806.2632000001031
+        }
+      },
+      "updates": {
+        "extraction": {
+          "n": 6,
+          "p50": 0.599999999627471,
+          "maximum": 3.2999999998137355,
+          "p95Screen": 3.2999999998137355
+        },
+        "validated": {
+          "n": 6,
+          "p50": 31.39990234375,
+          "maximum": 345.300048828125,
+          "p95Screen": 345.300048828125
+        },
+        "ms": {
+          "n": 6,
+          "p50": 0.599999999627471,
+          "maximum": 322.40000000037253,
+          "p95Screen": 322.40000000037253
+        },
+        "workerMs": {
+          "n": 6,
+          "p50": 27.5,
+          "maximum": 342.20000000018626,
+          "p95Screen": 342.20000000018626
+        },
+        "backendMs": {
+          "n": 3,
+          "p50": 242.51670000012382,
+          "maximum": 309.939800000393,
+          "p95Screen": 309.939800000393
+        }
+      },
+      "restart": {
+        "extraction": {
+          "n": 4,
+          "p50": 3.7000000001862645,
+          "maximum": 11.599999999627471,
+          "p95Screen": 11.599999999627471
+        },
+        "validated": {
+          "n": 4,
+          "p50": 297.600341796875,
+          "maximum": 874.80029296875,
+          "p95Screen": 874.80029296875
+        },
+        "ms": {
+          "n": 4,
+          "p50": 267.3999999994412,
+          "maximum": 838.4000000003725,
+          "p95Screen": 838.4000000003725
+        },
+        "workerMs": {
+          "n": 4,
+          "p50": 292.70000000018626,
+          "maximum": 861.5999999996275,
+          "p95Screen": 861.5999999996275
+        },
+        "backendMs": {
+          "n": 4,
+          "p50": 237.45049999979528,
+          "maximum": 806.2632000001031,
+          "p95Screen": 806.2632000001031
+        }
+      }
+    },
+    "hits": {
+      "C1": 6,
+      "v6": 6,
+      "v4": 6,
+      "gte": 3
+    }
+  },
+  "counts": {
+    "embed": 15,
+    "observations": 18,
+    "references": 18
+  },
+  "verdicts": {
+    "phishing": 12,
+    "uncertain": 3,
+    "legitimate": 3
+  },
+  "reasons": {
+    "classified": 15,
+    "margin": 1,
+    "disagreement": 2
+  },
+  "checks": [
+    "authenticated owner",
+    "Tab isolation",
+    "No stale result after outage",
+    "No revived state",
+    "Worker stopped",
+    "Cleared on restart",
+    "Fresh worker epoch",
+    "Restored theme",
+    "Permission removed",
+    "No unexpected page requests"
+  ],
+  "maxDifference": {
+    "v4": 1.6987323760986328e-06,
+    "v6": 8.642673492431641e-07,
+    "gte": 0.0,
+    "C1": 2.471046567364965e-08,
+    "F-tree": 0.0,
+    "DQ2": 0.0
+  },
+  "resourceChecks": {
+    "temporaryBytes": 60283446,
+    "maxSampledServiceRSS": 1168142336,
+    "validatedAbove320ms": [
+      "local",
+      "card",
+      "4",
+      "16",
+      "160",
+      "165"
+    ]
+  }
+}

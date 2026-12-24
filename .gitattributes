@@ -1,2 +1,8 @@
 * text=auto eol=lf
 *.png -text
+
+/research/phase5g/evidence/public-pins.json -text
+/research/run1p/** -text
+/research/run1r2/** -text
+/evidence/final_freeze/lock.json -text
+/dist/phishguard-restored/** -text

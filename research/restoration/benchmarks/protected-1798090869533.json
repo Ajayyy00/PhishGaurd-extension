@@ -1,0 +1,1363 @@
+{
+  "mode": "protected",
+  "shots": [
+    {
+      "target": "02_Installation/protected-1798090869533-installation.png",
+      "scenario": "startup",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:13.787Z"
+    },
+    {
+      "target": "03_Backend/protected-1798090869533-connecting.png",
+      "scenario": "startup",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:13.959Z"
+    },
+    {
+      "target": "04_Model_Initialization/protected-1798090869533-owner.png",
+      "scenario": "startup",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:31.492Z"
+    },
+    {
+      "target": "14_Settings/protected-1798090869533-dark.png",
+      "scenario": "startup",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:31.832Z"
+    },
+    {
+      "target": "12_Popup/protected-1798090869533-local-consent.png",
+      "scenario": "local",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:32.378Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-local.png",
+      "scenario": "local",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:34.333Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-local.png",
+      "scenario": "local",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:34.939Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-add.png",
+      "scenario": "add",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:36.197Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-add.png",
+      "scenario": "add",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:36.786Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-replace.png",
+      "scenario": "replace",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:37.530Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-replace.png",
+      "scenario": "replace",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:38.144Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-manual.png",
+      "scenario": "manual",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:39.560Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-manual.png",
+      "scenario": "manual",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:40.166Z"
+    },
+    {
+      "target": "07_Adaptive_Inference/protected-1798090869533-manual.png",
+      "scenario": "manual",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:40.263Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-otp.png",
+      "scenario": "otp",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:41.162Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-otp.png",
+      "scenario": "otp",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:41.763Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-card.png",
+      "scenario": "card",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:42.792Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-card.png",
+      "scenario": "card",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:43.395Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-route.png",
+      "scenario": "route",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:44.102Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-route.png",
+      "scenario": "route",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:44.728Z"
+    },
+    {
+      "target": "06_Dynamic_Reassessment/protected-1798090869533-reload.png",
+      "scenario": "reload",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:45.894Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-reload.png",
+      "scenario": "reload",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:46.489Z"
+    },
+    {
+      "target": "12_Popup/protected-1798090869533-0-consent.png",
+      "scenario": "0",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:47.153Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-0.png",
+      "scenario": "0",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:48.105Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-0.png",
+      "scenario": "0",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:48.699Z"
+    },
+    {
+      "target": "12_Popup/protected-1798090869533-1-consent.png",
+      "scenario": "1",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:49.240Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-1.png",
+      "scenario": "1",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:50.324Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-1.png",
+      "scenario": "1",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:50.948Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-4.png",
+      "scenario": "4",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:52.063Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-4.png",
+      "scenario": "4",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:52.626Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-7.png",
+      "scenario": "7",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:53.344Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-7.png",
+      "scenario": "7",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:53.917Z"
+    },
+    {
+      "target": "12_Popup/protected-1798090869533-16-consent.png",
+      "scenario": "16",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:54.410Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-16.png",
+      "scenario": "16",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:55.394Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-16.png",
+      "scenario": "16",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:55.992Z"
+    },
+    {
+      "target": "12_Popup/protected-1798090869533-17-consent.png",
+      "scenario": "17",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:56.599Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-17.png",
+      "scenario": "17",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:57.574Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-17.png",
+      "scenario": "17",
+      "mode": "protected",
+      "at": "2026-12-24T05:41:58.144Z"
+    },
+    {
+      "target": "16_Backend_Recovery/protected-1798090869533-disconnected.png",
+      "scenario": "outage",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:03.006Z"
+    },
+    {
+      "target": "16_Backend_Recovery/protected-1798090869533-recovered.png",
+      "scenario": "outage",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:14.730Z"
+    },
+    {
+      "target": "16_Backend_Recovery/protected-1798090869533-worker.png",
+      "scenario": "worker",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:17.150Z"
+    },
+    {
+      "target": "15_Browser_Restart/protected-1798090869533-reopened.png",
+      "scenario": "restart",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:20.564Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-160.png",
+      "scenario": "160",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:22.158Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-160.png",
+      "scenario": "160",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:22.766Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-161.png",
+      "scenario": "161",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:23.826Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-161.png",
+      "scenario": "161",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:24.434Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-165.png",
+      "scenario": "165",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:25.433Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-165.png",
+      "scenario": "165",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:26.029Z"
+    },
+    {
+      "target": "05_Live_Inference/protected-1798090869533-171.png",
+      "scenario": "171",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:27.020Z"
+    },
+    {
+      "target": "13_Dashboard/protected-1798090869533-171.png",
+      "scenario": "171",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:27.627Z"
+    },
+    {
+      "target": "18_Public/protected-1798090869533-end.png",
+      "scenario": "171",
+      "mode": "protected",
+      "at": "2026-12-24T05:42:29.319Z"
+    }
+  ],
+  "rows": [
+    {
+      "scenario": "local",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [],
+      "extraction": 12.599999999627471,
+      "slot": 1,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 1280,
+      "validated": 1318.10009765625,
+      "workerMs": 1302,
+      "backendMs": 1197.431499999766,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "add",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 2,
+        "rev": 2,
+        "route": 0
+      },
+      "change": "Fields changed",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 3.2999999998137355,
+      "slot": 2,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4"
+      ],
+      "ms": 257.40000000037253,
+      "validated": 283.2001953125,
+      "workerMs": 277.19999999925494,
+      "backendMs": 242.51670000012382,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "replace",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 3,
+        "rev": 3,
+        "route": 0
+      },
+      "change": "Fields changed",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 0.7999999998137355,
+      "slot": 3,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4",
+        "gte"
+      ],
+      "ms": 0.30000000074505806,
+      "validated": 22.7001953125,
+      "workerMs": 19.5,
+      "backendMs": null,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "manual",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 3,
+        "rev": 4,
+        "route": 0
+      },
+      "change": "Manual rescan",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 0.599999999627471,
+      "slot": 4,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4",
+        "gte"
+      ],
+      "ms": 0.599999999627471,
+      "validated": 24,
+      "workerMs": 20.800000000745058,
+      "backendMs": null,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "otp",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 4,
+        "rev": 5,
+        "route": 0
+      },
+      "change": "Fields changed",
+      "kinds": [
+        "otp"
+      ],
+      "extraction": 0.900000000372529,
+      "slot": 5,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4"
+      ],
+      "ms": 190.8999999994412,
+      "validated": 212.400146484375,
+      "workerMs": 209.6000000005588,
+      "backendMs": 178.97229999925912,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "card",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 5,
+        "rev": 6,
+        "route": 0
+      },
+      "change": "Fields changed",
+      "kinds": [
+        "card"
+      ],
+      "extraction": 0.39999999944120646,
+      "slot": 6,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4"
+      ],
+      "ms": 322.40000000037253,
+      "validated": 345.300048828125,
+      "workerMs": 342.20000000018626,
+      "backendMs": 309.939800000393,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "route",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "8CCB8835BD93447366C3EE11D35C45F6",
+        "instance": "efbe83f13e51357bef33c9394ad60ba4",
+        "field": 5,
+        "rev": 7,
+        "route": 1
+      },
+      "change": "Route changed",
+      "kinds": [
+        "card"
+      ],
+      "extraction": 0.2999999998137355,
+      "slot": 7,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [
+        "C1",
+        "v6",
+        "v4",
+        "gte"
+      ],
+      "ms": 0.2999999998137355,
+      "validated": 31.39990234375,
+      "workerMs": 27.5,
+      "backendMs": null,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "reload",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541483,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "3301F84C640F49ABE55A6651206E4D2A",
+        "instance": "f8d0d09d16e8e87932971ed62cecccc2",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [],
+      "extraction": 0.7000000001862645,
+      "slot": 8,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 295.90000000037253,
+      "validated": 315.39990234375,
+      "workerMs": 312.59999999962747,
+      "backendMs": 272.2626000004311,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "0",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "75455A5DC1A27535D943217CA70F5173",
+        "instance": "7bcbfac8f45eb89baa839f1996161ab5",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 8.5,
+      "slot": 9,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 41.299999999813735,
+      "validated": 69.400146484375,
+      "workerMs": 59.5,
+      "backendMs": 14.883700000609679,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "1",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "4F1CDD85968C70F4DF6B4370866CC31B",
+        "instance": "0e9c8f8541b7b64594671c274cd7eb47",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 9,
+      "slot": 10,
+      "state": "uncertain",
+      "why": "margin",
+      "hits": [],
+      "ms": 213.80000000074506,
+      "validated": 247.60009765625,
+      "workerMs": 235.09999999962747,
+      "backendMs": 186.73039999976027,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "4",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "A1224DA99572FCA838F7779279DD08BD",
+        "instance": "4db861bba9a3017d476a6b2c0b97bb9d",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "otp"
+      ],
+      "extraction": 12,
+      "slot": 11,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 293.59999999962747,
+      "validated": 332.499755859375,
+      "workerMs": 316.30000000074506,
+      "backendMs": 259.277000000111,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "7",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "F682735CB539E81104060A7111D3473D",
+        "instance": "f71458970f9b0acf848e4a495bec037b",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "card"
+      ],
+      "extraction": 7.2999999998137355,
+      "slot": 12,
+      "state": "uncertain",
+      "why": "disagreement",
+      "hits": [],
+      "ms": 107.6000000005588,
+      "validated": 138.89990234375,
+      "workerMs": 128.5,
+      "backendMs": 77.45119999981398,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "16",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "5412C6ED765584F9010775AA21101DDF",
+        "instance": "95adbab7940d7c5f5c5093660fa37d50",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 9.600000000558794,
+      "slot": 13,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 282.29999999981374,
+      "validated": 322.89990234375,
+      "workerMs": 308.59999999962747,
+      "backendMs": 238.68270000002667,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "17",
+      "launch": 1,
+      "binding": {
+        "tab": 1026541503,
+        "epoch": "72b861d0-c951-46bc-a5f3-a81de9189ce5",
+        "doc": "D0F4EA048C5DE144843E1DAE920B71F1",
+        "instance": "e64f95aa22dcccdba09adbfc0e968c94",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 8,
+      "slot": 14,
+      "state": "phishing",
+      "why": "classified",
+      "hits": [],
+      "ms": 285.90000000037253,
+      "validated": 318.39990234375,
+      "workerMs": 308,
+      "backendMs": 250.7091000006767,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "160",
+      "launch": 2,
+      "binding": {
+        "tab": 1026541571,
+        "epoch": "389c16c4-e481-4ebb-a126-9f1b23465c8a",
+        "doc": "4ED227144FEC143F12B9EEF43BF1D107",
+        "instance": "fd73d69bada03b4e23bb5948d35bc028",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 10.600000000558794,
+      "slot": 15,
+      "state": "uncertain",
+      "why": "disagreement",
+      "hits": [],
+      "ms": 838.4000000003725,
+      "validated": 874.80029296875,
+      "workerMs": 861.5999999996275,
+      "backendMs": 806.2632000001031,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "161",
+      "launch": 2,
+      "binding": {
+        "tab": 1026541571,
+        "epoch": "389c16c4-e481-4ebb-a126-9f1b23465c8a",
+        "doc": "F2C8CEDD9FC693A53F02A428DB886AD2",
+        "instance": "df6d57a5c3112e350b823803c272f68b",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "password"
+      ],
+      "extraction": 11.599999999627471,
+      "slot": 16,
+      "state": "legitimate",
+      "why": "classified",
+      "hits": [],
+      "ms": 250.70000000018626,
+      "validated": 292.199951171875,
+      "workerMs": 274.29999999981374,
+      "backendMs": 217.18460000010964,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "165",
+      "launch": 2,
+      "binding": {
+        "tab": 1026541571,
+        "epoch": "389c16c4-e481-4ebb-a126-9f1b23465c8a",
+        "doc": "40664477663951FD58E3F2A50DB92799",
+        "instance": "97eac5de695db7776fbd80ed3b309106",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [
+        "otp"
+      ],
+      "extraction": 3.7000000001862645,
+      "slot": 17,
+      "state": "legitimate",
+      "why": "classified",
+      "hits": [],
+      "ms": 320.40000000037253,
+      "validated": 349.800048828125,
+      "workerMs": 342.30000000074506,
+      "backendMs": 288.48759999982576,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    },
+    {
+      "scenario": "171",
+      "launch": 2,
+      "binding": {
+        "tab": 1026541571,
+        "epoch": "389c16c4-e481-4ebb-a126-9f1b23465c8a",
+        "doc": "6BA68D98E11799883CEA9F85CDD9C6CE",
+        "instance": "f0cad8b8883cb1294d3ba37dfdb98c92",
+        "field": 1,
+        "rev": 1,
+        "route": 0
+      },
+      "change": "Initial inspection",
+      "kinds": [],
+      "extraction": 0.900000000372529,
+      "slot": 18,
+      "state": "legitimate",
+      "why": "classified",
+      "hits": [],
+      "ms": 267.3999999994412,
+      "validated": 297.600341796875,
+      "workerMs": 292.70000000018626,
+      "backendMs": 237.45049999979528,
+      "ownerBound": true,
+      "popup": true,
+      "dashboard": true
+    }
+  ],
+  "errors": [],
+  "launches": [
+    {
+      "version": "134.0.6998.165",
+      "ms": 880.6618000000001
+    },
+    {
+      "version": "134.0.6998.165",
+      "ms": 501.42119999999704
+    }
+  ],
+  "tests": [
+    "authenticated owner",
+    "Tab isolation",
+    "No stale result after outage",
+    "No revived state",
+    "Worker stopped",
+    "Cleared on restart",
+    "Fresh worker epoch",
+    "Restored theme",
+    "Permission removed",
+    "No unexpected page requests"
+  ],
+  "network": 0,
+  "samples": [
+    {
+      "at": 1798090872.494724,
+      "processes": 7,
+      "rss": 407711744,
+      "private": 247283712,
+      "cpu": 3.09375,
+      "stage": "open",
+      "launch": 1
+    },
+    {
+      "at": 1798090895.150398,
+      "processes": 7,
+      "rss": 685252608,
+      "private": 558276608,
+      "cpu": 10.9375,
+      "stage": "initial",
+      "launch": 1
+    },
+    {
+      "at": 1798090904.9213924,
+      "processes": 6,
+      "rss": 699486208,
+      "private": 585150464,
+      "cpu": 17.0625,
+      "stage": "changed",
+      "launch": 1
+    },
+    {
+      "at": 1798090918.371857,
+      "processes": 8,
+      "rss": 840105984,
+      "private": 667865088,
+      "cpu": 24.53125,
+      "stage": "tabs",
+      "launch": 1
+    },
+    {
+      "at": 1798090919.0988638,
+      "processes": 7,
+      "rss": 768520192,
+      "private": 640413696,
+      "cpu": 24.234375,
+      "stage": "closed",
+      "launch": 1
+    },
+    {
+      "at": 1798090938.4613485,
+      "processes": 6,
+      "rss": 360329216,
+      "private": 178049024,
+      "cpu": 2.125,
+      "stage": "open",
+      "launch": 2
+    },
+    {
+      "at": 1798090947.9334064,
+      "processes": 7,
+      "rss": 699473920,
+      "private": 580780032,
+      "cpu": 9.703125,
+      "stage": "final",
+      "launch": 2
+    }
+  ],
+  "stages": [
+    {
+      "stage": "native",
+      "at": 1798090938139
+    },
+    {
+      "stage": "authentication",
+      "at": 1798090938304
+    },
+    {
+      "stage": "offscreen",
+      "at": 1798090938314
+    },
+    {
+      "stage": "connected",
+      "at": 1798090939133
+    }
+  ],
+  "instrumented": {
+    "engine.mjs": "3f2e19ba46d358e2d0061a16e6d30afd642e9670a13e105695c677cf7f058864",
+    "worker.js": "c116221cc98de40a000d45366292902ccd2cd6fd7a55837cbc65d54c5ae001bf"
+  },
+  "readyStages": [
+    {
+      "scenario": "startup",
+      "launch": 1,
+      "at": 1798090890207,
+      "stages": [
+        {
+          "stage": "native",
+          "at": 1798090871922
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090872472
+        },
+        {
+          "stage": "starting",
+          "at": 1798090872483
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090873966
+        },
+        {
+          "stage": "starting",
+          "at": 1798090873972
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090875174
+        },
+        {
+          "stage": "starting",
+          "at": 1798090875181
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090876498
+        },
+        {
+          "stage": "starting",
+          "at": 1798090876504
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090877837
+        },
+        {
+          "stage": "starting",
+          "at": 1798090877844
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090879128
+        },
+        {
+          "stage": "starting",
+          "at": 1798090879133
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090880389
+        },
+        {
+          "stage": "starting",
+          "at": 1798090880395
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090881649
+        },
+        {
+          "stage": "starting",
+          "at": 1798090881655
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090882936
+        },
+        {
+          "stage": "starting",
+          "at": 1798090882941
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090884174
+        },
+        {
+          "stage": "starting",
+          "at": 1798090884181
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090885417
+        },
+        {
+          "stage": "starting",
+          "at": 1798090885423
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090886719
+        },
+        {
+          "stage": "starting",
+          "at": 1798090886724
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090888053
+        },
+        {
+          "stage": "starting",
+          "at": 1798090888059
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090889275
+        },
+        {
+          "stage": "offscreen",
+          "at": 1798090889280
+        },
+        {
+          "stage": "connected",
+          "at": 1798090890204
+        }
+      ]
+    },
+    {
+      "scenario": "outage",
+      "launch": 1,
+      "at": 1798090933328,
+      "stages": [
+        {
+          "stage": "authentication",
+          "at": 1798090912393
+        },
+        {
+          "stage": "connected",
+          "at": 1798090912401
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090913677
+        },
+        {
+          "stage": "connected",
+          "at": 1798090913688
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090915182
+        },
+        {
+          "stage": "connected",
+          "at": 1798090915187
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090916408
+        },
+        {
+          "stage": "connected",
+          "at": 1798090916418
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090917915
+        },
+        {
+          "stage": "connected",
+          "at": 1798090917924
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090919175
+        },
+        {
+          "stage": "connected",
+          "at": 1798090919184
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090920239
+        },
+        {
+          "stage": "failed authentication",
+          "at": 1798090922292
+        },
+        {
+          "stage": "native",
+          "at": 1798090923552
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090923702
+        },
+        {
+          "stage": "starting",
+          "at": 1798090923708
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090925006
+        },
+        {
+          "stage": "starting",
+          "at": 1798090925013
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090926348
+        },
+        {
+          "stage": "starting",
+          "at": 1798090926357
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090927562
+        },
+        {
+          "stage": "starting",
+          "at": 1798090927567
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090928864
+        },
+        {
+          "stage": "starting",
+          "at": 1798090928880
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090930167
+        },
+        {
+          "stage": "starting",
+          "at": 1798090930177
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090931488
+        },
+        {
+          "stage": "starting",
+          "at": 1798090931494
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090932776
+        },
+        {
+          "stage": "offscreen",
+          "at": 1798090932781
+        },
+        {
+          "stage": "connected",
+          "at": 1798090933326
+        }
+      ]
+    },
+    {
+      "scenario": "worker",
+      "launch": 1,
+      "at": 1798090935742,
+      "stages": [
+        {
+          "stage": "native",
+          "at": 1798090935023
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090935146
+        },
+        {
+          "stage": "connected",
+          "at": 1798090935724
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090935731
+        },
+        {
+          "stage": "connected",
+          "at": 1798090935738
+        }
+      ]
+    },
+    {
+      "scenario": "restart",
+      "launch": 2,
+      "at": 1798090939145,
+      "stages": [
+        {
+          "stage": "native",
+          "at": 1798090938139
+        },
+        {
+          "stage": "authentication",
+          "at": 1798090938304
+        },
+        {
+          "stage": "offscreen",
+          "at": 1798090938314
+        },
+        {
+          "stage": "connected",
+          "at": 1798090939133
+        }
+      ]
+    }
+  ],
+  "last": {
+    "scenario": "171",
+    "permitted": true,
+    "ready": true,
+    "step": "connected",
+    "rev": 1,
+    "pending": false
+  },
+  "popupClosures": [
+    {
+      "targetGone": true,
+      "ms": 254.8853999999992
+    },
+    {
+      "targetGone": true,
+      "ms": 257.34019999999873
+    },
+    {
+      "targetGone": true,
+      "ms": 261.79219999999987
+    },
+    {
+      "targetGone": true,
+      "ms": 252.54139999999825
+    },
+    {
+      "targetGone": true,
+      "ms": 253.37059999999838
+    },
+    {
+      "targetGone": true,
+      "ms": 250.7476999999999
+    },
+    {
+      "targetGone": true,
+      "ms": 260.94409999999334
+    },
+    {
+      "targetGone": true,
+      "ms": 255.45580000000336
+    },
+    {
+      "targetGone": true,
+      "ms": 249.4438999999984
+    },
+    {
+      "targetGone": true,
+      "ms": 252.05400000000373
+    },
+    {
+      "targetGone": true,
+      "ms": 256.5141000000003
+    },
+    {
+      "targetGone": true,
+      "ms": 249.3827999999994
+    },
+    {
+      "targetGone": true,
+      "ms": 250.49780000000464
+    },
+    {
+      "targetGone": true,
+      "ms": 260.76690000000235
+    },
+    {
+      "targetGone": true,
+      "ms": 260.10839999999735
+    },
+    {
+      "targetGone": true,
+      "ms": 258.9392999999982
+    },
+    {
+      "targetGone": true,
+      "ms": 254.69019999999728
+    },
+    {
+      "targetGone": true,
+      "ms": 253.09060000001045
+    }
+  ]
+}

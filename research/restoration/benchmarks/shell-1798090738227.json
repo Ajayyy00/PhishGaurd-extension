@@ -1,0 +1,34 @@
+{
+  "mode": "shell",
+  "shots": [
+    {
+      "target": "18_Public/shell-1798090738227-no-grant.png",
+      "scenario": "No active grant",
+      "mode": "shell",
+      "at": "2026-12-24T05:38:59.353Z"
+    },
+    {
+      "target": "18_Public/shell-1798090738227-settings-reopened.png",
+      "scenario": "settings page after relaunch",
+      "mode": "shell",
+      "at": "2026-12-24T05:39:00.560Z"
+    },
+    {
+      "target": "18_Public/shell-1798090738227-popup-reopened.png",
+      "scenario": "popup page after relaunch",
+      "mode": "shell",
+      "at": "2026-12-24T05:39:00.764Z"
+    },
+    {
+      "target": "18_Public/shell-1798090738227-dashboard-reopened.png",
+      "scenario": "dashboard page after relaunch",
+      "mode": "shell",
+      "at": "2026-12-24T05:39:00.958Z"
+    }
+  ],
+  "requests": 0,
+  "state": "missing",
+  "version": "134.0.6998.165",
+  "relaunched": true,
+  "cleaned": true
+}

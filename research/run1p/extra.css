@@ -1,0 +1,9 @@
+.view{max-width:1020px;margin:auto;padding:24px}.view header{padding:6px 0 24px;border-bottom:1px solid var(--edge)}
+.view main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.view h1,.view footer{grid-column:1/-1}.view h1{margin:20px 0 4px}.view section{margin:0;align-self:start}
+.popup h1{display:none}.popup main section{margin:0 0 12px}.popup #host{overflow-wrap:anywhere}
+#reason,#explain{font-size:14px}.view .card,.popup .card{box-shadow:0 5px 22px #152d4b08}
+.view .summary{min-height:126px}.summary .signal{font-weight:700}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:6px 0}footer a{font-weight:600}
+#permissions div{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--edge);padding:10px 0}
+@media(max-width:720px){.view main{display:block}.view section,.view h1{margin-bottom:16px}}
