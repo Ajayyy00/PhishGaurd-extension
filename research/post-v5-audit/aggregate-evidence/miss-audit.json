@@ -1,0 +1,59 @@
+{
+  "shared_misses": 98,
+  "shared_missing_features": 0,
+  "transitions": {
+    "(0, 'no_alert', 'no_alert')": 648,
+    "(1, 'uncertain', 'uncertain')": 64,
+    "(1, 'phishing', 'phishing')": 86,
+    "(0, 'phishing', 'phishing')": 9,
+    "(0, 'uncertain', 'no_alert')": 13,
+    "(1, 'no_alert', 'no_alert')": 20,
+    "(0, 'uncertain', 'uncertain')": 52,
+    "(1, 'no_alert', 'uncertain')": 8,
+    "(1, 'uncertain', 'phishing')": 13,
+    "(1, 'uncertain', 'no_alert')": 6,
+    "(0, 'phishing', 'uncertain')": 4,
+    "(1, 'phishing', 'uncertain')": 13,
+    "(0, 'no_alert', 'uncertain')": 13
+  },
+  "archive_columns": [
+    "date",
+    "html",
+    "label",
+    "lang",
+    "lang_score",
+    "sha256",
+    "target",
+    "url"
+  ],
+  "archive_signals": {
+    "sign_in_or_account": 33,
+    "words_under_25": 10,
+    "archive_prefix_over_128k": 33,
+    "explicit_unavailable": 1
+  },
+  "normalized_text_duplicate_clusters_within_misses": 2,
+  "case_feature_signals": {
+    "forms": 47,
+    "password": 19,
+    "otp": 0,
+    "card": 0,
+    "credential_text": 36,
+    "root_path": 71,
+    "prefix_truncated": 33,
+    "node_truncated": 0,
+    "visible_text_length": 98,
+    "has_title": 97,
+    "title_brand_mismatch": 6
+  },
+  "within_half_margin_of_alert": {
+    "baseline": 8,
+    "v4": 11
+  },
+  "median_margin_to_alert": {
+    "baseline": -1.7913800385401286,
+    "v4": -1.6229668635031524
+  },
+  "confirmed_incorrect_labels": 0,
+  "label_verification_status": "unresolved; publisher labels and captures only"
+}

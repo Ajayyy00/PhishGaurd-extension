@@ -1,0 +1,26 @@
+{
+  "mode": "offline detached Chrome extraction plus persistent CPU ONNX subprocess roundtrip",
+  "scheduled": 200,
+  "successful": 200,
+  "requests": 0,
+  "startupMs": 684.8853999981657,
+  "peakBytes": 85700608,
+  "extractMs": {
+    "n": 200,
+    "p50": 3.200000047683716,
+    "p95": 8.100000023841858,
+    "max": 10.899999976158142
+  },
+  "inferenceMs": {
+    "n": 200,
+    "p50": 2.9413000447675586,
+    "p95": 5.847600055858493,
+    "max": 10.833799955435097
+  },
+  "totalMs": {
+    "n": 200,
+    "p50": 13.079600000000028,
+    "p95": 27.01419999999962,
+    "max": 39.204099999999926
+  }
+}

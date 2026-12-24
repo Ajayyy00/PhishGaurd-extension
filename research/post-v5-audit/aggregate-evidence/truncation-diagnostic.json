@@ -1,0 +1,14 @@
+{
+  "tested": 33,
+  "baseline_mismatch": 0,
+  "zero_network_requests": true,
+  "paired_transitions": {
+    "('uncertain', 'uncertain')": 19,
+    "('no_alert', 'no_alert')": 8,
+    "('uncertain', 'phishing')": 4,
+    "('uncertain', 'no_alert')": 2
+  },
+  "median_margin_change": 0.028419216242385525,
+  "largest_increase": 2.0435565648410616,
+  "largest_decrease": -1.6076618754166916
+}

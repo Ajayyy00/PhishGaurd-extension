@@ -1,0 +1,15 @@
+{
+  "aggregate-evidence/artifact-audit.json": "c06fbfbcb0e187faed3d1ff6fa47acc6de1b40d30655efab59daf93e4f661d97",
+  "aggregate-evidence/dataset-audit.json": "9379fa9c0d650b31c9a048c75111e628764e0526e3cca2ed790b9ce0093a2bc1",
+  "aggregate-evidence/development-ablation.json": "1334215b438c876f806ec6689b682f9567b8f11b052688eba0cc1571a149ef08",
+  "aggregate-evidence/development-curves.csv": "44e53b9afe2531c8c3c9d15fd6ab296b7538ec795effa5cc88b63bb602a54309",
+  "aggregate-evidence/fpr-panel-design.json": "599746b04b58798ab29788580af98a65c8c22acb5820c225f49a36168088ebe4",
+  "aggregate-evidence/miss-audit.json": "29dad1ea319f35876217d9a39776ca890287562dd02ae9728443aa42dd88c3cc",
+  "aggregate-evidence/strict-dom-ablation.json": "bd218f5e503cce0059e1d4c30a417736e3168f6f1f3775f96d5a4a72224759f1",
+  "aggregate-evidence/strict-dom-curves.csv": "4c02f8664419c5847ca7c4338a8562d55d49f186f882aa5c6f1b69212662fb2a",
+  "aggregate-evidence/truncation-diagnostic.json": "15e703f8402a68ee9025817b71a7c0e8b0b9bed35d75daae2dce8e4deedf5cca",
+  "aggregate-evidence/v4-runtime-replay.json": "52bc22cea919c6effeca8b93383b6fc63a516a82f857e489fdc0c9b1a605533c",
+  "aggregate-evidence/v5-checkpoint-replay.json": "3cfc714b82ca287f15c745eafffef00e67b700f54ee10f1e5cbeb713f28b290e",
+  "aggregate-evidence/v5-runtime-replay.json": "346bd52972266d52814241f0eaf387d69d9f120594c2a5f0ee9d69252e8a4787",
+  "frozen-configurations.json": "b761c02e8b0c7e9575c082de339e43bc8fcc35f3a1dbadf32e7066320741fb76"
+}

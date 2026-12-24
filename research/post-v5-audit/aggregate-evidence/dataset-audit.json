@@ -1,0 +1,204 @@
+{
+  "v5_group_screen": {
+    "domain": {
+      "keys": 15827,
+      "cross_role_keys": 0,
+      "rows_in_cross_role_keys": 0
+    },
+    "archive_prefix_exact": {
+      "keys": 15774,
+      "cross_role_keys": 0,
+      "rows_in_cross_role_keys": 0
+    },
+    "normalized_text_prefix": {
+      "keys": 11683,
+      "cross_role_keys": 4,
+      "rows_in_cross_role_keys": 11
+    }
+  },
+  "v5_exact_id_overlap_with_prior_enrollment": {
+    "fit": 8024,
+    "cut": 0,
+    "eval": 0
+  },
+  "v5_counts": {
+    "('fit', 'all')": 14659,
+    "('fit', 'prefix_truncated_192k')": 4197,
+    "('eval', 'all')": 994,
+    "('eval', 'prefix_truncated_192k')": 389,
+    "('cut', 'all')": 174,
+    "('cut', 'prefix_truncated_192k')": 70
+  },
+  "shards": {
+    "train-003.parquet": {
+      "records": 7127,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-004.parquet": {
+      "records": 7425,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-005.parquet": {
+      "records": 7870,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-006.parquet": {
+      "records": 8077,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-007.parquet": {
+      "records": 8470,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-008.parquet": {
+      "records": 8662,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-010.parquet": {
+      "records": 9031,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-011.parquet": {
+      "records": 9130,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-012.parquet": {
+      "records": 9260,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-013.parquet": {
+      "records": 9206,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-000.parquet": {
+      "records": 1000,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-001.parquet": {
+      "records": 5780,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    },
+    "train-002.parquet": {
+      "records": 6506,
+      "columns": [
+        "sha256",
+        "url",
+        "label",
+        "target",
+        "date",
+        "lang",
+        "lang_score",
+        "html"
+      ]
+    }
+  },
+  "interpretation": "Normalized-prefix matches are template candidates; absence is not proof of campaign separation. Publisher identifiers do not provide campaign or independent verification dates."
+}

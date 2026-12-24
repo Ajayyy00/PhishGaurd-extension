@@ -1,0 +1,1047 @@
+{
+  "scope": "historical development only; never a final holdout",
+  "split": {
+    "fit": [
+      4800,
+      3995
+    ],
+    "cut": [
+      1600,
+      1332
+    ],
+    "dev": [
+      1600,
+      1332
+    ]
+  },
+  "arms": {
+    "lexical_url": {
+      "features": [
+        "host_length",
+        "domain_length",
+        "subdomain_count",
+        "path_length",
+        "path_depth",
+        "host_digits",
+        "host_hyphens",
+        "path_digits",
+        "path_hyphens",
+        "path_percent",
+        "punycode",
+        "ip_host",
+        "root_path",
+        "url_credential_terms",
+        "host_credential_terms",
+        "host_entropy",
+        "path_entropy",
+        "host_brand_match",
+        "host_brand_mismatch"
+      ],
+      "roc_auc": 0.9203932057057056,
+      "average_precision": 0.8997944730419263,
+      "retrospective_recall_ceiling_at_1pct_fpr": 0.32732732732732733,
+      "primary": false,
+      "cutoff": {
+        "low": -1.1492072580522303,
+        "high": 2.1400791373206682,
+        "cells": [
+          {
+            "phishing": 8,
+            "no_alert": 1118,
+            "uncertain": 474,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 365,
+            "no_alert": 70,
+            "uncertain": 897,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 365,
+        "fp": 8,
+        "fn": 70,
+        "tn": 1118,
+        "coverage": 0.5324010914051842,
+        "coverage_b": 0.70375,
+        "coverage_p": 0.32657657657657657,
+        "accuracy": 0.9500320307495196,
+        "correct_all": 0.5057980900409277,
+        "recall": 0.27402402402402404,
+        "fpr": 0.005,
+        "conditional_fpr": 0.007104795737122558,
+        "precision": 0.9785522788203753,
+        "uncertain": 0.46759890859481584,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "cut_score_quantiles": {
+        "0": [
+          -4.2762549595710855,
+          -2.242850446631812,
+          1.3235377164140365
+        ],
+        "1": [
+          -1.1860318770029696,
+          1.4897062097758158,
+          3.6357161066407024
+        ]
+      },
+      "dev_score_quantiles": {
+        "0": [
+          -4.302800403542474,
+          -2.263311411642226,
+          1.4092345913261612
+        ],
+        "1": [
+          -1.206314677115028,
+          1.5063467093517047,
+          3.6129338998274996
+        ]
+      },
+      "dev": {
+        "cells": [
+          {
+            "phishing": 9,
+            "no_alert": 1091,
+            "uncertain": 500,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 375,
+            "no_alert": 71,
+            "uncertain": 886,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 375,
+        "fp": 9,
+        "fn": 71,
+        "tn": 1091,
+        "coverage": 0.5272851296043656,
+        "coverage_b": 0.6875,
+        "coverage_p": 0.33483483483483484,
+        "accuracy": 0.9482535575679172,
+        "correct_all": 0.5,
+        "recall": 0.28153153153153154,
+        "fpr": 0.005625,
+        "conditional_fpr": 0.008181818181818182,
+        "precision": 0.9765625,
+        "uncertain": 0.47271487039563437,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "dev_fpr_exact_one_sided_95_upper": 0.009795195163892097
+    },
+    "dom_context": {
+      "features": [
+        "prefix_truncated",
+        "node_truncated",
+        "has_title",
+        "headings",
+        "forms",
+        "inputs",
+        "password",
+        "username",
+        "otp",
+        "card",
+        "hidden_inputs",
+        "submit_controls",
+        "credential_forms",
+        "cross_site_forms",
+        "cross_site_credential_forms",
+        "unsupported_actions",
+        "post_forms",
+        "empty_actions",
+        "links",
+        "cross_site_links",
+        "empty_links",
+        "scripts",
+        "external_scripts",
+        "frames",
+        "cross_site_frames",
+        "images",
+        "external_images",
+        "meta_refresh",
+        "inline_sensitive_handlers",
+        "credential_text",
+        "urgency_text",
+        "payment_text",
+        "title_brand_match",
+        "title_brand_mismatch",
+        "credential_brand_mismatch",
+        "body_brand_mismatch",
+        "title_host_word_match",
+        "title_host_word_mismatch",
+        "visible_text_length",
+        "text_truncated",
+        "base_cross_site",
+        "credential_without_form",
+        "credential_to_host_mismatch",
+        "hidden_forms",
+        "foreign_link_domains",
+        "foreign_resource_domains",
+        "external_link_ratio",
+        "resource_host_identity",
+        "credential_term_count",
+        "title_length",
+        "internal_navigation",
+        "contact_or_policy",
+        "external_link_only"
+      ],
+      "roc_auc": 0.9594357638888888,
+      "average_precision": 0.9555653490623655,
+      "retrospective_recall_ceiling_at_1pct_fpr": 0.5465465465465466,
+      "primary": false,
+      "cutoff": {
+        "low": -0.5216255990338885,
+        "high": 2.6511657241176936,
+        "cells": [
+          {
+            "phishing": 8,
+            "no_alert": 1372,
+            "uncertain": 220,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 636,
+            "no_alert": 97,
+            "uncertain": 599,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 636,
+        "fp": 8,
+        "fn": 97,
+        "tn": 1372,
+        "coverage": 0.720668485675307,
+        "coverage_b": 0.8625,
+        "coverage_p": 0.5503003003003003,
+        "accuracy": 0.9503076194983436,
+        "correct_all": 0.684856753069577,
+        "recall": 0.4774774774774775,
+        "fpr": 0.005,
+        "conditional_fpr": 0.005797101449275362,
+        "precision": 0.9875776397515528,
+        "uncertain": 0.27933151432469305,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "cut_score_quantiles": {
+        "0": [
+          -4.113354765413319,
+          -2.7045394670109397,
+          1.0743922100058099
+        ],
+        "1": [
+          -1.118757540833884,
+          2.557430386402095,
+          5.004792543483382
+        ]
+      },
+      "dev_score_quantiles": {
+        "0": [
+          -4.14539546800868,
+          -2.6273677557997113,
+          1.0030091667704903
+        ],
+        "1": [
+          -0.8690813143913315,
+          2.5670001336599615,
+          5.007221079798749
+        ]
+      },
+      "dev": {
+        "cells": [
+          {
+            "phishing": 5,
+            "no_alert": 1358,
+            "uncertain": 237,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 640,
+            "no_alert": 92,
+            "uncertain": 600,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 640,
+        "fp": 5,
+        "fn": 92,
+        "tn": 1358,
+        "coverage": 0.7145293315143247,
+        "coverage_b": 0.851875,
+        "coverage_p": 0.5495495495495496,
+        "accuracy": 0.9536992840095465,
+        "correct_all": 0.6814461118690314,
+        "recall": 0.4804804804804805,
+        "fpr": 0.003125,
+        "conditional_fpr": 0.003668378576669112,
+        "precision": 0.9922480620155039,
+        "uncertain": 0.2854706684856753,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "dev_fpr_exact_one_sided_95_upper": 0.006559331974379765
+    },
+    "urlbert": {
+      "features": [],
+      "roc_auc": 0.9562917605105105,
+      "average_precision": 0.9475731053889633,
+      "retrospective_recall_ceiling_at_1pct_fpr": 0.512012012012012,
+      "primary": false,
+      "cutoff": {
+        "low": -0.7780246138572693,
+        "high": 4.173222541809082,
+        "cells": [
+          {
+            "phishing": 8,
+            "no_alert": 1345,
+            "uncertain": 247,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 421,
+            "no_alert": 84,
+            "uncertain": 827,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 421,
+        "fp": 8,
+        "fn": 84,
+        "tn": 1345,
+        "coverage": 0.6336971350613916,
+        "coverage_b": 0.845625,
+        "coverage_p": 0.3791291291291291,
+        "accuracy": 0.9504843918191603,
+        "correct_all": 0.602319236016371,
+        "recall": 0.3160660660660661,
+        "fpr": 0.005,
+        "conditional_fpr": 0.005912786400591279,
+        "precision": 0.9813519813519813,
+        "uncertain": 0.3663028649386085,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "cut_score_quantiles": {
+        "0": [
+          -4.230268669128418,
+          -3.979159355163574,
+          3.201339662075042
+        ],
+        "1": [
+          -1.2797992408275605,
+          4.051389455795288,
+          4.25970413684845
+        ]
+      },
+      "dev_score_quantiles": {
+        "0": [
+          -4.227399468421936,
+          -3.97673761844635,
+          3.1680993437767024
+        ],
+        "1": [
+          -1.455168902873993,
+          4.07373571395874,
+          4.264632630348205
+        ]
+      },
+      "dev": {
+        "cells": [
+          {
+            "phishing": 7,
+            "no_alert": 1325,
+            "uncertain": 268,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 475,
+            "no_alert": 99,
+            "uncertain": 758,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 475,
+        "fp": 7,
+        "fn": 99,
+        "tn": 1325,
+        "coverage": 0.650068212824011,
+        "coverage_b": 0.8325,
+        "coverage_p": 0.43093093093093093,
+        "accuracy": 0.944386149003148,
+        "correct_all": 0.6139154160982264,
+        "recall": 0.3566066066066066,
+        "fpr": 0.004375,
+        "conditional_fpr": 0.005255255255255256,
+        "precision": 0.9854771784232366,
+        "uncertain": 0.3499317871759891,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "dev_fpr_exact_one_sided_95_upper": 0.008201787636250442
+    },
+    "compact": {
+      "features": [
+        "logit_v6",
+        "host_length",
+        "domain_length",
+        "subdomain_count",
+        "path_length",
+        "path_depth",
+        "host_digits",
+        "host_hyphens",
+        "path_digits",
+        "path_hyphens",
+        "path_percent",
+        "punycode",
+        "ip_host",
+        "root_path",
+        "url_credential_terms",
+        "host_credential_terms",
+        "host_entropy",
+        "path_entropy",
+        "host_brand_match",
+        "host_brand_mismatch",
+        "prefix_truncated",
+        "node_truncated",
+        "has_title",
+        "headings",
+        "forms",
+        "inputs",
+        "password",
+        "username",
+        "otp",
+        "card",
+        "hidden_inputs",
+        "submit_controls",
+        "credential_forms",
+        "cross_site_forms",
+        "cross_site_credential_forms",
+        "unsupported_actions",
+        "post_forms",
+        "empty_actions",
+        "links",
+        "cross_site_links",
+        "empty_links",
+        "scripts",
+        "external_scripts",
+        "frames",
+        "cross_site_frames",
+        "images",
+        "external_images",
+        "meta_refresh",
+        "inline_sensitive_handlers",
+        "credential_text",
+        "urgency_text",
+        "payment_text",
+        "title_brand_match",
+        "title_brand_mismatch",
+        "credential_brand_mismatch",
+        "body_brand_mismatch",
+        "title_host_word_match",
+        "title_host_word_mismatch",
+        "visible_text_length",
+        "text_truncated",
+        "base_cross_site",
+        "credential_without_form",
+        "credential_to_host_mismatch",
+        "hidden_forms",
+        "foreign_link_domains",
+        "foreign_resource_domains",
+        "external_link_ratio",
+        "resource_host_identity",
+        "credential_term_count",
+        "title_length",
+        "sparse_root",
+        "internal_navigation",
+        "contact_or_policy",
+        "external_link_only"
+      ],
+      "roc_auc": 0.9864006193693693,
+      "average_precision": 0.9843506490242425,
+      "retrospective_recall_ceiling_at_1pct_fpr": 0.8055555555555556,
+      "primary": false,
+      "cutoff": {
+        "low": 0.7526578042613159,
+        "high": 3.2978923539410543,
+        "cells": [
+          {
+            "phishing": 8,
+            "no_alert": 1530,
+            "uncertain": 62,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 784,
+            "no_alert": 113,
+            "uncertain": 435,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 784,
+        "fp": 8,
+        "fn": 113,
+        "tn": 1530,
+        "coverage": 0.8304911323328786,
+        "coverage_b": 0.96125,
+        "coverage_p": 0.6734234234234234,
+        "accuracy": 0.9503080082135523,
+        "correct_all": 0.7892223738062756,
+        "recall": 0.5885885885885885,
+        "fpr": 0.005,
+        "conditional_fpr": 0.005201560468140442,
+        "precision": 0.98989898989899,
+        "uncertain": 0.16950886766712142,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "cut_score_quantiles": {
+        "0": [
+          -5.667965547916682,
+          -4.399155740944584,
+          0.5533808876201312
+        ],
+        "1": [
+          0.07003345771336479,
+          3.6088869148724454,
+          5.116989001516558
+        ]
+      },
+      "dev_score_quantiles": {
+        "0": [
+          -5.69465411075459,
+          -4.3464529377064665,
+          0.33411496856070744
+        ],
+        "1": [
+          -0.10733284767212568,
+          3.597706718054376,
+          5.129883418463582
+        ]
+      },
+      "dev": {
+        "cells": [
+          {
+            "phishing": 2,
+            "no_alert": 1543,
+            "uncertain": 55,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 794,
+            "no_alert": 119,
+            "uncertain": 419,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 794,
+        "fp": 2,
+        "fn": 119,
+        "tn": 1543,
+        "coverage": 0.8383356070941337,
+        "coverage_b": 0.965625,
+        "coverage_p": 0.6854354354354354,
+        "accuracy": 0.950772986167616,
+        "correct_all": 0.7970668485675307,
+        "recall": 0.5960960960960962,
+        "fpr": 0.00125,
+        "conditional_fpr": 0.0012944983818770227,
+        "precision": 0.9974874371859297,
+        "uncertain": 0.16166439290586632,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "dev_fpr_exact_one_sided_95_upper": 0.003929592034224515
+    },
+    "multi_view": {
+      "features": [
+        "logit_v6",
+        "host_length",
+        "domain_length",
+        "subdomain_count",
+        "path_length",
+        "path_depth",
+        "host_digits",
+        "host_hyphens",
+        "path_digits",
+        "path_hyphens",
+        "path_percent",
+        "punycode",
+        "ip_host",
+        "root_path",
+        "url_credential_terms",
+        "host_credential_terms",
+        "host_entropy",
+        "path_entropy",
+        "host_brand_match",
+        "host_brand_mismatch",
+        "prefix_truncated",
+        "node_truncated",
+        "has_title",
+        "headings",
+        "forms",
+        "inputs",
+        "password",
+        "username",
+        "otp",
+        "card",
+        "hidden_inputs",
+        "submit_controls",
+        "credential_forms",
+        "cross_site_forms",
+        "cross_site_credential_forms",
+        "unsupported_actions",
+        "post_forms",
+        "empty_actions",
+        "links",
+        "cross_site_links",
+        "empty_links",
+        "scripts",
+        "external_scripts",
+        "frames",
+        "cross_site_frames",
+        "images",
+        "external_images",
+        "meta_refresh",
+        "inline_sensitive_handlers",
+        "credential_text",
+        "urgency_text",
+        "payment_text",
+        "title_brand_match",
+        "title_brand_mismatch",
+        "credential_brand_mismatch",
+        "body_brand_mismatch",
+        "title_host_word_match",
+        "title_host_word_mismatch",
+        "visible_text_length",
+        "text_truncated",
+        "base_cross_site",
+        "credential_without_form",
+        "credential_to_host_mismatch",
+        "hidden_forms",
+        "foreign_link_domains",
+        "foreign_resource_domains",
+        "external_link_ratio",
+        "resource_host_identity",
+        "credential_term_count",
+        "title_length",
+        "sparse_root",
+        "internal_navigation",
+        "contact_or_policy",
+        "external_link_only",
+        "v6_https",
+        "v6_https_host",
+        "v6_path_delta",
+        "v6_scheme_delta"
+      ],
+      "roc_auc": 0.989451951951952,
+      "average_precision": 0.9883330677095332,
+      "retrospective_recall_ceiling_at_1pct_fpr": 0.8498498498498499,
+      "primary": false,
+      "cutoff": {
+        "low": 0.8315417212853149,
+        "high": 3.255468852031811,
+        "cells": [
+          {
+            "phishing": 8,
+            "no_alert": 1538,
+            "uncertain": 54,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 862,
+            "no_alert": 118,
+            "uncertain": 352,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 862,
+        "fp": 8,
+        "fn": 118,
+        "tn": 1538,
+        "coverage": 0.8615279672578445,
+        "coverage_b": 0.96625,
+        "coverage_p": 0.7357357357357357,
+        "accuracy": 0.9501187648456056,
+        "correct_all": 0.8185538881309686,
+        "recall": 0.6471471471471472,
+        "fpr": 0.005,
+        "conditional_fpr": 0.00517464424320828,
+        "precision": 0.9908045977011494,
+        "uncertain": 0.13847203274215553,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "cut_score_quantiles": {
+        "0": [
+          -5.672169856111952,
+          -4.606152980970485,
+          0.4325247476152564
+        ],
+        "1": [
+          -0.020525472171028868,
+          3.8841129531307104,
+          5.412046684470114
+        ]
+      },
+      "dev_score_quantiles": {
+        "0": [
+          -5.6842767429730525,
+          -4.502950327127925,
+          0.09311643280809766
+        ],
+        "1": [
+          0.16760273898604675,
+          3.8704350656632336,
+          5.411625531144116
+        ]
+      },
+      "dev": {
+        "cells": [
+          {
+            "phishing": 3,
+            "no_alert": 1555,
+            "uncertain": 42,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          {
+            "phishing": 876,
+            "no_alert": 104,
+            "uncertain": 352,
+            "unavailable": 0,
+            "unsupported": 0
+          }
+        ],
+        "tp": 876,
+        "fp": 3,
+        "fn": 104,
+        "tn": 1555,
+        "coverage": 0.8656207366984994,
+        "coverage_b": 0.97375,
+        "coverage_p": 0.7357357357357357,
+        "accuracy": 0.9578408195429472,
+        "correct_all": 0.8291268758526603,
+        "recall": 0.6576576576576577,
+        "fpr": 0.001875,
+        "conditional_fpr": 0.0019255455712451862,
+        "precision": 0.9965870307167235,
+        "uncertain": 0.13437926330150068,
+        "unavailable": 0.0,
+        "unsupported": 0.0
+      },
+      "dev_fpr_exact_one_sided_95_upper": 0.004838840684274681
+    }
+  },
+  "paired_vs_compact": {
+    "lexical_url": {
+      "coverage": {
+        "B": [
+          0.8250341064120055,
+          0.8512960436562074
+        ],
+        "challenger": [
+          0.5092087312414734,
+          0.5450204638472033
+        ],
+        "change": [
+          -0.3304911323328785,
+          -0.2922919508867666
+        ]
+      },
+      "correct_all": {
+        "B": [
+          0.7824010914051842,
+          0.8113915416098226
+        ],
+        "challenger": [
+          0.4815825375170532,
+          0.5180763983628922
+        ],
+        "change": [
+          -0.315825375170532,
+          -0.2786493860845839
+        ]
+      },
+      "accuracy": {
+        "B": [
+          0.9421116999592336,
+          0.9589492125164782
+        ],
+        "challenger": [
+          0.9366427171783148,
+          0.9590114562099039
+        ],
+        "change": [
+          -0.014743662974336783,
+          0.009524817777054469
+        ]
+      },
+      "recall": {
+        "B": [
+          0.5694029850746268,
+          0.6219969203594634
+        ],
+        "challenger": [
+          0.25736434108527134,
+          0.3050459135050972
+        ],
+        "change": [
+          -0.34421425656073157,
+          -0.28527366279710525
+        ]
+      },
+      "fpr": {
+        "B": [
+          0.0,
+          0.00315059861373661
+        ],
+        "challenger": [
+          0.002449479485609308,
+          0.009523809523809525
+        ],
+        "change": [
+          0.0006218712338926484,
+          0.008690389442150432
+        ]
+      }
+    },
+    "dom_context": {
+      "coverage": {
+        "B": [
+          0.8250341064120055,
+          0.8512960436562074
+        ],
+        "challenger": [
+          0.6984993178717599,
+          0.7309004092769441
+        ],
+        "change": [
+          -0.1398362892223738,
+          -0.10743519781718969
+        ]
+      },
+      "correct_all": {
+        "B": [
+          0.7824010914051842,
+          0.8113915416098226
+        ],
+        "challenger": [
+          0.6647339699863575,
+          0.6984993178717599
+        ],
+        "change": [
+          -0.1302864938608459,
+          -0.10061391541609821
+        ]
+      },
+      "accuracy": {
+        "B": [
+          0.9421116999592336,
+          0.9589492125164782
+        ],
+        "challenger": [
+          0.9443645083932853,
+          0.9622736116145003
+        ],
+        "change": [
+          -0.006328245749599617,
+          0.01208593746793158
+        ]
+      },
+      "recall": {
+        "B": [
+          0.5694029850746268,
+          0.6219969203594634
+        ],
+        "challenger": [
+          0.4538690476190476,
+          0.5074744018125465
+        ],
+        "change": [
+          -0.14101842311065294,
+          -0.08986927135827362
+        ]
+      },
+      "fpr": {
+        "B": [
+          0.0,
+          0.00315059861373661
+        ],
+        "challenger": [
+          0.000628140703517588,
+          0.006238400533332086
+        ],
+        "change": [
+          -0.0012507817385866166,
+          0.005497861942577887
+        ]
+      }
+    },
+    "urlbert": {
+      "coverage": {
+        "B": [
+          0.8250341064120055,
+          0.8512960436562074
+        ],
+        "challenger": [
+          0.6326739427012278,
+          0.667462482946794
+        ],
+        "change": [
+          -0.20497953615279674,
+          -0.17121418826739432
+        ]
+      },
+      "correct_all": {
+        "B": [
+          0.7824010914051842,
+          0.8113915416098226
+        ],
+        "challenger": [
+          0.5961800818553888,
+          0.6316507503410641
+        ],
+        "change": [
+          -0.19884038199181442,
+          -0.167462482946794
+        ]
+      },
+      "accuracy": {
+        "B": [
+          0.9421116999592336,
+          0.9589492125164782
+        ],
+        "challenger": [
+          0.9339419978517723,
+          0.954230973922299
+        ],
+        "change": [
+          -0.01574272903971764,
+          0.0027581683243780666
+        ]
+      },
+      "recall": {
+        "B": [
+          0.5694029850746268,
+          0.6219969203594634
+        ],
+        "challenger": [
+          0.33134328358208953,
+          0.38233110075713456
+        ],
+        "change": [
+          -0.2675119098642172,
+          -0.2125456714298687
+        ]
+      },
+      "fpr": {
+        "B": [
+          0.0,
+          0.00315059861373661
+        ],
+        "challenger": [
+          0.0012714558169103624,
+          0.0077570743692043425
+        ],
+        "change": [
+          0.000628140703517588,
+          0.006131301884876227
+        ]
+      }
+    },
+    "multi_view": {
+      "coverage": {
+        "B": [
+          0.8250341064120055,
+          0.8512960436562074
+        ],
+        "challenger": [
+          0.8533424283765347,
+          0.8778990450204639
+        ],
+        "change": [
+          0.017053206002728527,
+          0.03785811732605726
+        ]
+      },
+      "correct_all": {
+        "B": [
+          0.7824010914051842,
+          0.8113915416098226
+        ],
+        "challenger": [
+          0.8154843110504775,
+          0.8427694406548432
+        ],
+        "change": [
+          0.023192360163710735,
+          0.04160982264665758
+        ]
+      },
+      "accuracy": {
+        "B": [
+          0.9421116999592336,
+          0.9589492125164782
+        ],
+        "challenger": [
+          0.9499408633041475,
+          0.9653528371270307
+        ],
+        "change": [
+          0.0011512661250839386,
+          0.013122649686547597
+        ]
+      },
+      "recall": {
+        "B": [
+          0.5694029850746268,
+          0.6219969203594634
+        ],
+        "challenger": [
+          0.6316579144786196,
+          0.6831306990881459
+        ],
+        "change": [
+          0.04305846661597771,
+          0.0811638591117918
+        ]
+      },
+      "fpr": {
+        "B": [
+          0.0,
+          0.00315059861373661
+        ],
+        "challenger": [
+          0.0,
+          0.004326328800988875
+        ],
+        "change": [
+          0.0,
+          0.0019120458891013388
+        ]
+      }
+    }
+  }
+}
