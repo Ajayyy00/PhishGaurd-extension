@@ -1,0 +1,786 @@
+{
+  "device": "cuda",
+  "torch": "2.5.1+cu121",
+  "encoder_startup_ms": 19569.976799964905,
+  "enrollment": {
+    "sources": [
+      "train-000.parquet",
+      "train-001.parquet",
+      "train-002.parquet"
+    ],
+    "raw": {
+      "('eval', '0')": 1336,
+      "('gap', '0')": 3218,
+      "('fit', '0')": 2183,
+      "('fit', '1')": 1892,
+      "('gap', '1')": 1137,
+      "('cut', '1')": 2440,
+      "('cut', '0')": 589,
+      "('eval', '1')": 491
+    },
+    "dropped": {
+      "url": 122,
+      "group_conflict": 8833
+    },
+    "eligible_groups": {
+      "('eval', 0)": 789,
+      "('fit', 0)": 1315,
+      "('fit', 1)": 264,
+      "('cut', 1)": 970,
+      "('eval', 1)": 248,
+      "('cut', 0)": 366
+    },
+    "selected": {
+      "('eval', 0)": 789,
+      "('fit', 0)": 1315,
+      "('fit', 1)": 264,
+      "('cut', 1)": 970,
+      "('eval', 1)": 248,
+      "('cut', 0)": 366
+    }
+  },
+  "extraction": {
+    "rows": 3952,
+    "unavailable": 192,
+    "networkAttempts": 0,
+    "version": "159.0.8154.113",
+    "mode": "detached DOM topic extraction"
+  },
+  "extract_ms": {
+    "n": 3952,
+    "p50": 11.399999976158142,
+    "p95": 52,
+    "max": 173.79999995231628
+  },
+  "models": {
+    "plain": {
+      "selection": {
+        "primary": null,
+        "diagnostic": {
+          "low": -3.745977441979548,
+          "high": 0.7155577014640367,
+          "cells": [
+            {
+              "phishing": 3,
+              "no_alert": 248,
+              "uncertain": 90,
+              "unavailable": 25,
+              "unsupported": 0
+            },
+            {
+              "phishing": 327,
+              "no_alert": 27,
+              "uncertain": 594,
+              "unavailable": 22,
+              "unsupported": 0
+            }
+          ],
+          "tp": 327,
+          "fp": 3,
+          "fn": 27,
+          "tn": 248,
+          "coverage": 0.4528443113772455,
+          "coverage_b": 0.6857923497267759,
+          "coverage_p": 0.3649484536082474,
+          "accuracy": 0.9504132231404959,
+          "correct_all": 0.43038922155688625,
+          "recall": 0.3371134020618557,
+          "fpr": 0.00819672131147541,
+          "conditional_fpr": 0.01195219123505976,
+          "precision": 0.990909090909091,
+          "uncertain": 0.5119760479041916,
+          "unavailable": 0.035179640718562874,
+          "unsupported": 0.0
+        },
+        "curve": [
+          {
+            "target": 60,
+            "low": -5.5306189104260515,
+            "high": -1.2789501082646746,
+            "cells": [
+              {
+                "phishing": 22,
+                "no_alert": 127,
+                "uncertain": 192,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 652,
+                "no_alert": 1,
+                "uncertain": 295,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 652,
+            "fp": 22,
+            "fn": 1,
+            "tn": 127,
+            "coverage": 0.6002994011976048,
+            "coverage_b": 0.40710382513661203,
+            "coverage_p": 0.6731958762886598,
+            "accuracy": 0.9713216957605985,
+            "correct_all": 0.5830838323353293,
+            "recall": 0.6721649484536083,
+            "fpr": 0.060109289617486336,
+            "conditional_fpr": 0.1476510067114094,
+            "precision": 0.9673590504451038,
+            "uncertain": 0.36452095808383234,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 70,
+            "low": -5.724579554456211,
+            "high": -1.8946908217087928,
+            "cells": [
+              {
+                "phishing": 34,
+                "no_alert": 114,
+                "uncertain": 193,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 787,
+                "no_alert": 1,
+                "uncertain": 160,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 787,
+            "fp": 34,
+            "fn": 1,
+            "tn": 114,
+            "coverage": 0.7005988023952096,
+            "coverage_b": 0.40437158469945356,
+            "coverage_p": 0.8123711340206186,
+            "accuracy": 0.9626068376068376,
+            "correct_all": 0.6744011976047904,
+            "recall": 0.811340206185567,
+            "fpr": 0.09289617486338798,
+            "conditional_fpr": 0.22972972972972974,
+            "precision": 0.9585870889159561,
+            "uncertain": 0.26422155688622756,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 80,
+            "low": -5.38825367317282,
+            "high": -2.655456345478676,
+            "cells": [
+              {
+                "phishing": 51,
+                "no_alert": 148,
+                "uncertain": 142,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 867,
+                "no_alert": 3,
+                "uncertain": 78,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 867,
+            "fp": 51,
+            "fn": 3,
+            "tn": 148,
+            "coverage": 0.8001497005988024,
+            "coverage_b": 0.5437158469945356,
+            "coverage_p": 0.8969072164948454,
+            "accuracy": 0.9494855004677268,
+            "correct_all": 0.7597305389221557,
+            "recall": 0.8938144329896908,
+            "fpr": 0.13934426229508196,
+            "conditional_fpr": 0.2562814070351759,
+            "precision": 0.9444444444444444,
+            "uncertain": 0.16467065868263472,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 90,
+            "low": -3.571006149203829,
+            "high": -2.6035869801133105,
+            "cells": [
+              {
+                "phishing": 48,
+                "no_alert": 257,
+                "uncertain": 36,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 865,
+                "no_alert": 33,
+                "uncertain": 50,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 865,
+            "fp": 48,
+            "fn": 33,
+            "tn": 257,
+            "coverage": 0.9004491017964071,
+            "coverage_b": 0.8333333333333334,
+            "coverage_p": 0.9257731958762887,
+            "accuracy": 0.9326683291770573,
+            "correct_all": 0.8398203592814372,
+            "recall": 0.8917525773195877,
+            "fpr": 0.13114754098360656,
+            "conditional_fpr": 0.15737704918032788,
+            "precision": 0.9474260679079957,
+            "uncertain": 0.06437125748502993,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 95,
+            "low": -3.5540471077176945,
+            "high": -3.337440302954044,
+            "cells": [
+              {
+                "phishing": 74,
+                "no_alert": 258,
+                "uncertain": 9,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 904,
+                "no_alert": 34,
+                "uncertain": 10,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 904,
+            "fp": 74,
+            "fn": 34,
+            "tn": 258,
+            "coverage": 0.9505988023952096,
+            "coverage_b": 0.907103825136612,
+            "coverage_p": 0.9670103092783505,
+            "accuracy": 0.9149606299212598,
+            "correct_all": 0.8697604790419161,
+            "recall": 0.931958762886598,
+            "fpr": 0.20218579234972678,
+            "conditional_fpr": 0.22289156626506024,
+            "precision": 0.9243353783231084,
+            "uncertain": 0.014221556886227544,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          }
+        ]
+      },
+      "primary_feasible": false,
+      "evaluation": {
+        "cells": [
+          {
+            "phishing": 9,
+            "no_alert": 544,
+            "uncertain": 178,
+            "unavailable": 58,
+            "unsupported": 0
+          },
+          {
+            "phishing": 89,
+            "no_alert": 36,
+            "uncertain": 119,
+            "unavailable": 4,
+            "unsupported": 0
+          }
+        ],
+        "tp": 89,
+        "fp": 9,
+        "fn": 36,
+        "tn": 544,
+        "coverage": 0.6538090646094503,
+        "coverage_b": 0.7008871989860583,
+        "coverage_p": 0.5040322580645161,
+        "accuracy": 0.9336283185840708,
+        "correct_all": 0.6104146576663452,
+        "recall": 0.3588709677419355,
+        "fpr": 0.011406844106463879,
+        "conditional_fpr": 0.0162748643761302,
+        "precision": 0.9081632653061225,
+        "uncertain": 0.28640308582449375,
+        "unavailable": 0.05978784956605593,
+        "unsupported": 0.0
+      },
+      "numeric_ms": {
+        "n": 200,
+        "p50": 0.24699997901916504,
+        "p95": 0.5088000297546387,
+        "max": 8.29699993133545
+      },
+      "encoder_ms": null,
+      "model_bytes": 209003,
+      "portable_bytes": 77274,
+      "offline_process_peak_bytes": 4421136384
+    },
+    "compact": {
+      "selection": {
+        "primary": null,
+        "diagnostic": {
+          "low": -3.014728531591501,
+          "high": 1.4091440065946517,
+          "cells": [
+            {
+              "phishing": 3,
+              "no_alert": 301,
+              "uncertain": 37,
+              "unavailable": 25,
+              "unsupported": 0
+            },
+            {
+              "phishing": 516,
+              "no_alert": 40,
+              "uncertain": 392,
+              "unavailable": 22,
+              "unsupported": 0
+            }
+          ],
+          "tp": 516,
+          "fp": 3,
+          "fn": 40,
+          "tn": 301,
+          "coverage": 0.6437125748502994,
+          "coverage_b": 0.8306010928961749,
+          "coverage_p": 0.5731958762886598,
+          "accuracy": 0.95,
+          "correct_all": 0.6115269461077845,
+          "recall": 0.5319587628865979,
+          "fpr": 0.00819672131147541,
+          "conditional_fpr": 0.009868421052631578,
+          "precision": 0.9942196531791907,
+          "uncertain": 0.32110778443113774,
+          "unavailable": 0.035179640718562874,
+          "unsupported": 0.0
+        },
+        "curve": [
+          {
+            "target": 60,
+            "low": -6.777354230328795,
+            "high": 0.7368822270138717,
+            "cells": [
+              {
+                "phishing": 5,
+                "no_alert": 147,
+                "uncertain": 189,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 650,
+                "no_alert": 0,
+                "uncertain": 298,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 650,
+            "fp": 5,
+            "fn": 0,
+            "tn": 147,
+            "coverage": 0.6002994011976048,
+            "coverage_b": 0.41530054644808745,
+            "coverage_p": 0.6701030927835051,
+            "accuracy": 0.9937655860349127,
+            "correct_all": 0.5965568862275449,
+            "recall": 0.6701030927835051,
+            "fpr": 0.01366120218579235,
+            "conditional_fpr": 0.03289473684210526,
+            "precision": 0.9923664122137404,
+            "uncertain": 0.36452095808383234,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 70,
+            "low": -5.392138517022488,
+            "high": 0.3628671833270427,
+            "cells": [
+              {
+                "phishing": 6,
+                "no_alert": 231,
+                "uncertain": 104,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 696,
+                "no_alert": 3,
+                "uncertain": 249,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 696,
+            "fp": 6,
+            "fn": 3,
+            "tn": 231,
+            "coverage": 0.7005988023952096,
+            "coverage_b": 0.6475409836065574,
+            "coverage_p": 0.7206185567010309,
+            "accuracy": 0.9903846153846154,
+            "correct_all": 0.6938622754491018,
+            "recall": 0.7175257731958763,
+            "fpr": 0.01639344262295082,
+            "conditional_fpr": 0.02531645569620253,
+            "precision": 0.9914529914529915,
+            "uncertain": 0.26422155688622756,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 80,
+            "low": -5.583493376744879,
+            "high": -1.0949672531554266,
+            "cells": [
+              {
+                "phishing": 15,
+                "no_alert": 226,
+                "uncertain": 100,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 825,
+                "no_alert": 3,
+                "uncertain": 120,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 825,
+            "fp": 15,
+            "fn": 3,
+            "tn": 226,
+            "coverage": 0.8001497005988024,
+            "coverage_b": 0.6584699453551912,
+            "coverage_p": 0.8536082474226804,
+            "accuracy": 0.9831618334892422,
+            "correct_all": 0.7866766467065869,
+            "recall": 0.8505154639175257,
+            "fpr": 0.040983606557377046,
+            "conditional_fpr": 0.06224066390041494,
+            "precision": 0.9821428571428571,
+            "uncertain": 0.16467065868263472,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 90,
+            "low": -4.793822584643363,
+            "high": -2.8046896280596925,
+            "cells": [
+              {
+                "phishing": 38,
+                "no_alert": 253,
+                "uncertain": 50,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 903,
+                "no_alert": 9,
+                "uncertain": 36,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 903,
+            "fp": 38,
+            "fn": 9,
+            "tn": 253,
+            "coverage": 0.9004491017964071,
+            "coverage_b": 0.7950819672131147,
+            "coverage_p": 0.9402061855670103,
+            "accuracy": 0.9609310058187863,
+            "correct_all": 0.8652694610778443,
+            "recall": 0.9309278350515464,
+            "fpr": 0.10382513661202186,
+            "conditional_fpr": 0.13058419243986255,
+            "precision": 0.9596174282678002,
+            "uncertain": 0.06437125748502993,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          },
+          {
+            "target": 95,
+            "low": -3.628628510112228,
+            "high": -3.216724096395127,
+            "cells": [
+              {
+                "phishing": 45,
+                "no_alert": 285,
+                "uncertain": 11,
+                "unavailable": 25,
+                "unsupported": 0
+              },
+              {
+                "phishing": 912,
+                "no_alert": 28,
+                "uncertain": 8,
+                "unavailable": 22,
+                "unsupported": 0
+              }
+            ],
+            "tp": 912,
+            "fp": 45,
+            "fn": 28,
+            "tn": 285,
+            "coverage": 0.9505988023952096,
+            "coverage_b": 0.9016393442622951,
+            "coverage_p": 0.9690721649484536,
+            "accuracy": 0.9425196850393701,
+            "correct_all": 0.8959580838323353,
+            "recall": 0.9402061855670103,
+            "fpr": 0.12295081967213115,
+            "conditional_fpr": 0.13636363636363635,
+            "precision": 0.9529780564263323,
+            "uncertain": 0.014221556886227544,
+            "unavailable": 0.035179640718562874,
+            "unsupported": 0.0
+          }
+        ]
+      },
+      "primary_feasible": false,
+      "evaluation": {
+        "cells": [
+          {
+            "phishing": 4,
+            "no_alert": 642,
+            "uncertain": 85,
+            "unavailable": 58,
+            "unsupported": 0
+          },
+          {
+            "phishing": 98,
+            "no_alert": 42,
+            "uncertain": 104,
+            "unavailable": 4,
+            "unsupported": 0
+          }
+        ],
+        "tp": 98,
+        "fp": 4,
+        "fn": 42,
+        "tn": 642,
+        "coverage": 0.7579556412729026,
+        "coverage_b": 0.8187579214195184,
+        "coverage_p": 0.5645161290322581,
+        "accuracy": 0.9414758269720102,
+        "correct_all": 0.7135969141755063,
+        "recall": 0.3951612903225806,
+        "fpr": 0.005069708491761723,
+        "conditional_fpr": 0.006191950464396285,
+        "precision": 0.9607843137254902,
+        "uncertain": 0.18225650916104147,
+        "unavailable": 0.05978784956605593,
+        "unsupported": 0.0
+      },
+      "numeric_ms": {
+        "n": 200,
+        "p50": 0.6536999940872192,
+        "p95": 0.8473000526428223,
+        "max": 10.77269995212555
+      },
+      "encoder_ms": {
+        "n": 200,
+        "p50": 24.763399958610535,
+        "p95": 40.40599989891052,
+        "max": 57.61620008945465
+      },
+      "model_bytes": 202394,
+      "portable_bytes": 74118,
+      "offline_process_peak_bytes": 4423188480
+    }
+  },
+  "targets": {
+    "coverage": 0.95,
+    "accuracy": 0.95,
+    "recall": 0.9,
+    "fpr": 0.01,
+    "extraction_p95_ms": 25,
+    "validated_p95_ms": 320,
+    "service_peak_bytes": 300000000
+  },
+  "paired_plain_compact": {
+    "B": {
+      "cells": [
+        {
+          "phishing": 9,
+          "no_alert": 544,
+          "uncertain": 178,
+          "unavailable": 58,
+          "unsupported": 0
+        },
+        {
+          "phishing": 89,
+          "no_alert": 36,
+          "uncertain": 119,
+          "unavailable": 4,
+          "unsupported": 0
+        }
+      ],
+      "tp": 89,
+      "fp": 9,
+      "fn": 36,
+      "tn": 544,
+      "coverage": 0.6538090646094503,
+      "coverage_b": 0.7008871989860583,
+      "coverage_p": 0.5040322580645161,
+      "accuracy": 0.9336283185840708,
+      "correct_all": 0.6104146576663452,
+      "recall": 0.3588709677419355,
+      "fpr": 0.011406844106463879,
+      "conditional_fpr": 0.0162748643761302,
+      "precision": 0.9081632653061225,
+      "uncertain": 0.28640308582449375,
+      "unavailable": 0.05978784956605593,
+      "unsupported": 0.0
+    },
+    "candidate": {
+      "cells": [
+        {
+          "phishing": 4,
+          "no_alert": 642,
+          "uncertain": 85,
+          "unavailable": 58,
+          "unsupported": 0
+        },
+        {
+          "phishing": 98,
+          "no_alert": 42,
+          "uncertain": 104,
+          "unavailable": 4,
+          "unsupported": 0
+        }
+      ],
+      "tp": 98,
+      "fp": 4,
+      "fn": 42,
+      "tn": 642,
+      "coverage": 0.7579556412729026,
+      "coverage_b": 0.8187579214195184,
+      "coverage_p": 0.5645161290322581,
+      "accuracy": 0.9414758269720102,
+      "correct_all": 0.7135969141755063,
+      "recall": 0.3951612903225806,
+      "fpr": 0.005069708491761723,
+      "conditional_fpr": 0.006191950464396285,
+      "precision": 0.9607843137254902,
+      "uncertain": 0.18225650916104147,
+      "unavailable": 0.05978784956605593,
+      "unsupported": 0.0
+    },
+    "transitions": {
+      "0/no_alert/no_alert": 534,
+      "0/uncertain/no_alert": 108,
+      "0/unavailable/unavailable": 58,
+      "1/uncertain/phishing": 35,
+      "1/uncertain/no_alert": 17,
+      "0/uncertain/uncertain": 68,
+      "1/phishing/phishing": 61,
+      "1/uncertain/uncertain": 67,
+      "1/phishing/uncertain": 27,
+      "1/no_alert/uncertain": 10,
+      "1/no_alert/no_alert": 24,
+      "0/phishing/phishing": 2,
+      "0/no_alert/uncertain": 10,
+      "1/no_alert/phishing": 2,
+      "0/uncertain/phishing": 2,
+      "0/phishing/uncertain": 7,
+      "1/unavailable/unavailable": 4,
+      "1/phishing/no_alert": 1
+    },
+    "changes": {
+      "resolved_correct": 143,
+      "resolved_wrong": 19,
+      "lost_decisions": 54,
+      "newly_missed": 28,
+      "extra_false_alerts": 2
+    },
+    "intervals": {
+      "coverage": {
+        "B": [
+          0.6239151398264223,
+          0.682738669238187
+        ],
+        "challenger": [
+          0.7309546769527483,
+          0.7830279652844745
+        ],
+        "change": [
+          0.07714561234329798,
+          0.13211186113789775
+        ]
+      },
+      "correct_all": {
+        "B": [
+          0.579556412729026,
+          0.6403085824493732
+        ],
+        "challenger": [
+          0.6856316297010607,
+          0.7405978784956606
+        ],
+        "change": [
+          0.0790742526518804,
+          0.1282545805207329
+        ]
+      },
+      "accuracy": {
+        "B": [
+          0.9142011834319527,
+          0.9513274336283186
+        ],
+        "challenger": [
+          0.9241462173959533,
+          0.9570871261378413
+        ],
+        "change": [
+          -0.008362098036857496,
+          0.024247644724290737
+        ]
+      },
+      "recall": {
+        "B": [
+          0.2983154729781821,
+          0.4188691993880673
+        ],
+        "challenger": [
+          0.3333333333333333,
+          0.45564516129032256
+        ],
+        "change": [
+          -0.02822866331461405,
+          0.09999999999999998
+        ]
+      },
+      "fpr": {
+        "B": [
+          0.005012531328320802,
+          0.01923138639281129
+        ],
+        "challenger": [
+          0.0012406947890818859,
+          0.0103359173126615
+        ],
+        "change": [
+          -0.013924050632911392,
+          0.0012301643411984158
+        ]
+      }
+    }
+  }
+}

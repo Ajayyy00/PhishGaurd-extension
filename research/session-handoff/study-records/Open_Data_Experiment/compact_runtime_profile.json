@@ -1,0 +1,19 @@
+{
+  "parity_rows": 188,
+  "max_raw_difference": 0.0,
+  "exact_state_parity": true,
+  "mode": "standalone offline Python encoder and classifier process; no deployed service",
+  "device": "cuda",
+  "scheduled": 200,
+  "success": 188,
+  "unavailable": 12,
+  "inference_ms": {
+    "n": 188,
+    "p50": 24.865099906921387,
+    "p95": 35.58240008354187,
+    "max": 3280.37969994545
+  },
+  "startup_ms": 5884.394699931145,
+  "process_rss_sample_peak": 4416831488,
+  "gpu_peak_bytes": 29360128
+}

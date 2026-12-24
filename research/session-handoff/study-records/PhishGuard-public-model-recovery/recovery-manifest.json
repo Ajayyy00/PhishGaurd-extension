@@ -1,0 +1,76 @@
+{
+  "source_commits": {
+    "git": "7d7d54d79832a8489aab509218348294f341ca77",
+    "gte-small": "17e1f347d17fe144873b1201da91788898c639cd",
+    "urlbert-tiny-v6": "020744435b3be870dabb2bba0b41237bea69b84b",
+    "urlbert-tiny-v4": "fd962a5cd04e20ceed46aa8a6e31a2b40d4c8916",
+    "onnxruntime-web": "1.22.0"
+  },
+  "verified": [
+    {
+      "name": "gte-config.json",
+      "bytes": 583,
+      "sha256": "00273cdfb3e05c7304d180270bdef8adae45023e7bdfc396338bdd815943dc59"
+    },
+    {
+      "name": "gte-model.safetensors",
+      "bytes": 66746168,
+      "sha256": "9a1eb90bbac323ea08aa5629b624fe6ae75db121b904799c2266a1e2c2de22d2"
+    },
+    {
+      "name": "gte-tokenizer.json",
+      "bytes": 711661,
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+    },
+    {
+      "name": "ort-wasm-simd-threaded.mjs",
+      "bytes": 20856,
+      "sha256": "30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8"
+    },
+    {
+      "name": "ort-wasm-simd-threaded.wasm",
+      "bytes": 11210254,
+      "sha256": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4"
+    },
+    {
+      "name": "ort.wasm.min.mjs",
+      "bytes": 48259,
+      "sha256": "6ef726f355b791129f7ddf3f62e7877a16b9b777abe87004b8ab306e6b9cf265"
+    },
+    {
+      "name": "v4.encoder",
+      "bytes": 14760312,
+      "sha256": "5f8465219ef5fe99edd89c576af0f2f72386c3550e111be7d609384e3df2b6c6"
+    },
+    {
+      "name": "v4.json",
+      "bytes": 10039,
+      "sha256": "89a6203b3def4d83019141cff251f761cb8c49970ee4c5421f906bce7fd33504"
+    },
+    {
+      "name": "v6.encoder",
+      "bytes": 8137160,
+      "sha256": "880ec26f8ffa1ded0271d9eaac9ac89142150670097b8265b6c36078d754858a"
+    },
+    {
+      "name": "v6.head",
+      "bytes": 1588416,
+      "sha256": "1124b55b0863605e0a4926be8d6c3a1dfaf3561a3a88a2a5c6005803459b1ee8"
+    },
+    {
+      "name": "v6.json",
+      "bytes": 522873,
+      "sha256": "fb33f4dcbb63482e875a8c40ed58a6cbb5231e8b94f9001b0981a34c18cf5877"
+    }
+  ],
+  "missing": [
+    "C1",
+    "DQ2",
+    "F-tree",
+    "coef.bin",
+    "idf.bin",
+    "rules.json",
+    "v4.onnx",
+    "v6.onnx"
+  ]
+}

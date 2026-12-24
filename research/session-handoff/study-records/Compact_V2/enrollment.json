@@ -1,0 +1,40 @@
+{
+  "sources": [
+    "train-000.parquet",
+    "train-001.parquet",
+    "train-002.parquet",
+    "train-003.parquet",
+    "train-004.parquet",
+    "train-005.parquet"
+  ],
+  "raw": {
+    "('eval', '0')": 3583,
+    "('gap', '0')": 8579,
+    "('fit', '0')": 6006,
+    "('fit', '1')": 4996,
+    "('gap', '1')": 3126,
+    "('cut', '1')": 6573,
+    "('cut', '0')": 1571,
+    "('eval', '1')": 1274
+  },
+  "dropped": {
+    "url": 319,
+    "group_conflict": 29603
+  },
+  "eligible_groups": {
+    "('cut', 1)": 1326,
+    "('eval', 0)": 1089,
+    "('cut', 0)": 454,
+    "('fit', 0)": 2006,
+    "('fit', 1)": 335,
+    "('eval', 1)": 327
+  },
+  "selected": {
+    "('cut', 1)": 1326,
+    "('eval', 0)": 1089,
+    "('cut', 0)": 454,
+    "('fit', 0)": 2000,
+    "('fit', 1)": 335,
+    "('eval', 1)": 327
+  }
+}

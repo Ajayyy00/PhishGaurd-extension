@@ -1,0 +1,54 @@
+{
+  "enrollment.json": {
+    "bytes": 832,
+    "sha256": "3cb1f14f490ab5355f3752b132ae2651e31e72ddd002081876e69a17688b470c"
+  },
+  "experiment-source.zip": {
+    "bytes": 22621,
+    "sha256": "a9403133b34b166a50993999d5552f36842a077c98b755f86a25fb425c13f819"
+  },
+  "extraction.json": {
+    "bytes": 1456,
+    "sha256": "9645ea1477045cd845cfb5a102c25c06cd52f12134f061b4979ebcf8e3782bd4"
+  },
+  "onnx-parity.json": {
+    "bytes": 120,
+    "sha256": "44020289cd2dd3b9f465f4b242c18f1b5f95a3e54f69eeead18770df417929aa"
+  },
+  "original.json": {
+    "bytes": 74282,
+    "sha256": "a43f1f1fa471fc1edae44edf37fc62a8bd9508c01ee7e592da5b0af44ca4f29b"
+  },
+  "original.txt": {
+    "bytes": 202883,
+    "sha256": "ea247f59ab1328c376b0967ee2f0bfa209a2f8fc8d45d43685592f5bd4215fe9"
+  },
+  "PLAN.md": {
+    "bytes": 2644,
+    "sha256": "89d11d942b4865c8abd402e95251437b016f03f2b23820a39569fd12eec03a41"
+  },
+  "REPORT.md": {
+    "bytes": 4098,
+    "sha256": "69697f9f82c8f2cac61db42b7f0b7b61cd9aee15ecd390af3125304d1de6ee12"
+  },
+  "results.json": {
+    "bytes": 26007,
+    "sha256": "0f3fe5bbe5940d390493bc27b19484b638119bccf03c6b33df90d8b3c3cb1d43"
+  },
+  "runtime-profile.json": {
+    "bytes": 579,
+    "sha256": "229ce03146e7675b50baf4b24fe8ab08f36b49123e23ec850ba3992f12129c68"
+  },
+  "v2.json": {
+    "bytes": 72603,
+    "sha256": "283f7db050a4dd18eb1bd42462ef57c437be3b1d64d09a6eab4688273cb209ff"
+  },
+  "v2.txt": {
+    "bytes": 197603,
+    "sha256": "ca298077539e3afbc308a0a47b420f3ddefaa5662aea4afce9d97956bbfd358d"
+  },
+  "v6-fp32.onnx": {
+    "bytes": 9861491,
+    "sha256": "f3e3356f4372cd3f0f72a065ba26f938c47504dc69fee5ac9236405ad2097e39"
+  }
+}

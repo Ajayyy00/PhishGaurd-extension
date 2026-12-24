@@ -1,0 +1,26 @@
+{
+  "mode": "offline Chrome detached DOM plus portable scorer, no extension worker",
+  "count": 200,
+  "unavailable": 12,
+  "networkAttempts": 0,
+  "initMs": 213.56550000000016,
+  "extraction": {
+    "n": 200,
+    "p50": 14.699999928474426,
+    "p95": 57.39999997615814,
+    "max": 97.90000009536743
+  },
+  "validated": {
+    "n": 188,
+    "p50": 14,
+    "p95": 50.200000047683716,
+    "max": 98
+  },
+  "roundtrip": {
+    "n": 200,
+    "p50": 52.459499999999935,
+    "p95": 181.9985999999999,
+    "max": 317.1238000000003
+  },
+  "modelBytes": 77274
+}

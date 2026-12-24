@@ -1,0 +1,9 @@
+# Compact V3 exploratory protocol
+
+V2 diagnosis uses already-scored data only: 30 lost phishing decisions and 12 gained; typical lost cases were root URLs with sparse text and no credential form. V3 retains V2 inputs plus bounded resource-domain and identity signals, link/resource ratios, topic counts, sparse-root interactions, stylesheet/icon and inert navigation signals. No unbounded parsing or execution of archived scripts.
+
+Use pinned PhreshPhish train shards 006–008 for new cutoff/evaluation and fit, with group audit across shards 000–008. Earlier records may enter fit only if their capture date is in the original fit window. All other prior records are quarantined, and groups spanning roles or conflicting labels are rejected. Same date windows as V2: July–August 2024 fit; October 2024–June 2025 cutoff; August–8 September 2025 evaluation. Cap fit at 6,000 groups/class and other roles at 2,000/class; groups selected by fixed salted digest. No official test split. Independent label maturity, near-duplicate campaigns and historical/pretrained overlap remain unresolved. This is exploratory.
+
+Compare frozen V2, retrained V2 (same data and train recipe as V3), and V3 on identical held-out rows. Train both refits with the original LightGBM recipe plus balanced class sample weights, equal aggregate class weight; no hyperparameter search. V3 adds new features only. Select primary or maximum-recall diagnostic cutoff exclusively on cutoff data using a conservative 0.75% FP budget, classified accuracy >=95%, and primary recall >=90%. Evaluate all rows once, report uncertainty/availability and the 1% full FPR target. No evaluation-driven adjustment.
+
+Reuse the V2 pinned FP32 CPU ONNX graph and bounded 192 KiB parser. Report raw extraction p95, full standalone browser-to-worker warm response p95, peak worker RSS and startup. No production authorization or same-cohort Frozen B comparison.

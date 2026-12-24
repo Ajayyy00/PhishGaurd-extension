@@ -1,0 +1,58 @@
+{
+  "compact.json": {
+    "bytes": 74118,
+    "sha256": "fdd53a629676165bd4c1ed4ec2b081c1a37e99a614fb14e81352f60a641ecc3b"
+  },
+  "compact.txt": {
+    "bytes": 202394,
+    "sha256": "58241afb97f94f0c4d57c9eaaa88540a96b95a9a5db5ed0b1d57e01a658b4a05"
+  },
+  "compact_runtime_profile.json": {
+    "bytes": 505,
+    "sha256": "c1bf15117519d4dbfa85cd78000ad1a5783a715f328ee023f039c26326db862c"
+  },
+  "enrollment-initial.json": {
+    "bytes": 671,
+    "sha256": "0387016fb9fcceee097c4ef7524e5be6990719b6880df9bd81a2593297566e1a"
+  },
+  "enrollment.json": {
+    "bytes": 747,
+    "sha256": "0479a15f5975bacd50007bd1f9bc88224018a73cbd82562ce18149d1c3e51fdf"
+  },
+  "experiment-source.zip": {
+    "bytes": 13860,
+    "sha256": "0c2ee3005121dfff022c5727fe28b4f80b5b6129bcc26b9228fd95047d0d5e9a"
+  },
+  "extraction.json": {
+    "bytes": 138,
+    "sha256": "e277ef8ab5ab9f23b2afc282a1058633f6449f1ad7ecac7ac9d96275d85fa457"
+  },
+  "plain.json": {
+    "bytes": 77274,
+    "sha256": "05e896ca4cb841f2d495623bfc6c8f62b6e8e07b1bf1047f3198f6f549952d16"
+  },
+  "plain.txt": {
+    "bytes": 209003,
+    "sha256": "4b908acfea17e0fb841b03e1ce6aaf43d37de1c76267accb83f70453ad009fa2"
+  },
+  "plain_browser_profile.json": {
+    "bytes": 550,
+    "sha256": "75aa63d5126ca97c097fe69dfc221068fc645e55114e9e04a04f7d14f9452a52"
+  },
+  "plain_parity.json": {
+    "bytes": 80,
+    "sha256": "cf205abf8181e2049159c82d1ca9aaed61e93656154f6e7d3a8ce83959aa1e5b"
+  },
+  "PLAN.md": {
+    "bytes": 2256,
+    "sha256": "3d394385e5e6d048834a722e765c25fa140d75751cf3cf7bb593f58a5259c28f"
+  },
+  "REPORT.md": {
+    "bytes": 9010,
+    "sha256": "15adf4970b1e04ac2a44c8e7b9a06860f42c0c650b8521d6741cd0dbab178176"
+  },
+  "results.json": {
+    "bytes": 23251,
+    "sha256": "eac751d1776775e1e8a6332759eb052e68ab0d5dff9da2b0169a5942c6dba4a5"
+  }
+}

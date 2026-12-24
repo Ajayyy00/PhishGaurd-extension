@@ -1,0 +1,196 @@
+{
+  "transitions": {
+    "(0, 'no_alert', 'no_alert')": 648,
+    "(1, 'uncertain', 'uncertain')": 64,
+    "(1, 'phishing', 'phishing')": 86,
+    "(0, 'phishing', 'phishing')": 9,
+    "(0, 'uncertain', 'no_alert')": 13,
+    "(1, 'no_alert', 'no_alert')": 20,
+    "(0, 'uncertain', 'uncertain')": 52,
+    "(1, 'no_alert', 'uncertain')": 8,
+    "(1, 'uncertain', 'phishing')": 13,
+    "(1, 'uncertain', 'no_alert')": 6,
+    "(0, 'phishing', 'uncertain')": 4,
+    "(1, 'phishing', 'uncertain')": 13,
+    "(0, 'no_alert', 'uncertain')": 13
+  },
+  "phishing": {
+    "miss_miss": {
+      "n": 98,
+      "median": {
+        "v6_probability": 0.6575653851032257,
+        "root_path": 1.0,
+        "forms": 0.0,
+        "password": 0.0,
+        "prefix_truncated": 0.0,
+        "sparse_root": 0.0,
+        "foreign_link_domains": 1.0,
+        "path_length": 1.0,
+        "visible_text_length": 3044.0
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.7244897959183674,
+        "forms": 0.47959183673469385,
+        "password": 0.19387755102040816,
+        "prefix_truncated": 0.336734693877551,
+        "sparse_root": 0.15306122448979592,
+        "foreign_link_domains": 0.5510204081632653,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    },
+    "alert_alert": {
+      "n": 86,
+      "median": {
+        "v6_probability": 0.9843036830425262,
+        "root_path": 1.0,
+        "forms": 1.0,
+        "password": 0.0,
+        "prefix_truncated": 0.0,
+        "sparse_root": 0.0,
+        "foreign_link_domains": 1.0,
+        "path_length": 1.0,
+        "visible_text_length": 610.0
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.6395348837209303,
+        "forms": 0.5232558139534884,
+        "password": 0.2558139534883721,
+        "prefix_truncated": 0.3372093023255814,
+        "sparse_root": 0.23255813953488372,
+        "foreign_link_domains": 0.5348837209302325,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    },
+    "miss_alert": {
+      "n": 13,
+      "median": {
+        "v6_probability": 0.9716317653656006,
+        "root_path": 0,
+        "forms": 0,
+        "password": 0,
+        "prefix_truncated": 0,
+        "sparse_root": 0,
+        "foreign_link_domains": 1,
+        "path_length": 4,
+        "visible_text_length": 5252
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.46153846153846156,
+        "forms": 0.3076923076923077,
+        "password": 0.15384615384615385,
+        "prefix_truncated": 0.46153846153846156,
+        "sparse_root": 0.0,
+        "foreign_link_domains": 0.6153846153846154,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    },
+    "alert_miss": {
+      "n": 13,
+      "median": {
+        "v6_probability": 0.981166660785675,
+        "root_path": 1,
+        "forms": 0,
+        "password": 0,
+        "prefix_truncated": 0,
+        "sparse_root": 0,
+        "foreign_link_domains": 1,
+        "path_length": 1,
+        "visible_text_length": 5098
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.7692307692307693,
+        "forms": 0.46153846153846156,
+        "password": 0.15384615384615385,
+        "prefix_truncated": 0.23076923076923078,
+        "sparse_root": 0.07692307692307693,
+        "foreign_link_domains": 0.6923076923076923,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    }
+  },
+  "benign": {
+    "miss_miss": {
+      "n": 726,
+      "median": {
+        "v6_probability": 0.01824124250560999,
+        "root_path": 0.0,
+        "forms": 0.0,
+        "password": 0.0,
+        "prefix_truncated": 1.0,
+        "sparse_root": 0.0,
+        "foreign_link_domains": 1.0,
+        "path_length": 26.0,
+        "visible_text_length": 3072.0
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.1046831955922865,
+        "forms": 0.4986225895316804,
+        "password": 0.10881542699724518,
+        "prefix_truncated": 0.59366391184573,
+        "sparse_root": 0.028925619834710745,
+        "foreign_link_domains": 0.5289256198347108,
+        "path_length": 1.0,
+        "visible_text_length": 0.9958677685950413
+      }
+    },
+    "alert_alert": {
+      "n": 9,
+      "median": {
+        "v6_probability": 0.9827170372009277,
+        "root_path": 0,
+        "forms": 0,
+        "password": 0,
+        "prefix_truncated": 0,
+        "sparse_root": 0,
+        "foreign_link_domains": 0,
+        "path_length": 8,
+        "visible_text_length": 552
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.3333333333333333,
+        "forms": 0.0,
+        "password": 0.0,
+        "prefix_truncated": 0.3333333333333333,
+        "sparse_root": 0.3333333333333333,
+        "foreign_link_domains": 0.4444444444444444,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    },
+    "alert_miss": {
+      "n": 4,
+      "median": {
+        "v6_probability": 0.9828446805477142,
+        "root_path": 0.0,
+        "forms": 0.0,
+        "password": 0.0,
+        "prefix_truncated": 0.5,
+        "sparse_root": 0.0,
+        "foreign_link_domains": 0.0,
+        "path_length": 35.0,
+        "visible_text_length": 350.5
+      },
+      "positive_fraction": {
+        "v6_probability": 1.0,
+        "root_path": 0.25,
+        "forms": 0.0,
+        "password": 0.0,
+        "prefix_truncated": 0.5,
+        "sparse_root": 0.25,
+        "foreign_link_domains": 0.0,
+        "path_length": 1.0,
+        "visible_text_length": 1.0
+      }
+    }
+  }
+}
